@@ -1,0 +1,2320 @@
+fileFormatVersion: 2
+guid: ec0808ae348af41f0961b4d9ddde2ca7
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Box001
+    100002: Box002
+    100004: Box003
+    100006: Box004
+    100008: Box005
+    100010: Box006
+    100012: Box007
+    100014: Box009
+    100016: Box010
+    100018: Box024
+    100020: Box025
+    100022: Box026
+    100024: Box027
+    100026: Box028
+    100028: Box029
+    100030: Box030
+    100032: Box031
+    100034: Box032
+    100036: Box035
+    100038: Box036
+    100040: Cylinder001
+    100042: Cylinder002
+    100044: Cylinder003
+    100046: Cylinder004
+    100048: Cylinder005
+    100050: Cylinder006
+    100052: Cylinder007
+    100054: Cylinder008
+    100056: Cylinder009
+    100058: Cylinder010
+    100060: Cylinder011
+    100062: Cylinder012
+    100064: Cylinder013
+    100066: Cylinder014
+    100068: Cylinder015
+    100070: Cylinder016
+    100072: Cylinder017
+    100074: Cylinder018
+    100076: Cylinder019
+    100078: Cylinder020
+    100080: Cylinder021
+    100082: Cylinder022
+    100084: Cylinder023
+    100086: Cylinder024
+    100088: Cylinder025
+    100090: Cylinder026
+    100092: Cylinder031
+    100094: Cylinder032
+    100096: Cylinder033
+    100098: Cylinder033 1
+    100100: Cylinder034
+    100102: Cylinder034 1
+    100104: Cylinder035
+    100106: Cylinder036
+    100108: Cylinder037
+    100110: Cylinder038
+    100112: Cylinder039
+    100114: Cylinder040
+    100116: Cylinder040 1
+    100118: Cylinder042
+    100120: Cylinder043
+    100122: Cylinder044
+    100124: Cylinder045
+    100126: Cylinder046
+    100128: Cylinder047
+    100130: Cylinder048
+    100132: Cylinder049
+    100134: Cylinder050
+    100136: Cylinder051
+    100138: Cylinder052
+    100140: Cylinder053
+    100142: Cylinder054
+    100144: Cylinder055
+    100146: Cylinder056
+    100148: Cylinder057
+    100150: Cylinder058
+    100152: Cylinder059
+    100154: Cylinder060
+    100156: Cylinder061
+    100158: Cylinder062
+    100160: Cylinder063
+    100162: Cylinder064
+    100164: Cylinder065
+    100166: Cylinder066
+    100168: Cylinder067
+    100170: Cylinder068
+    100172: Cylinder069
+    100174: Cylinder070
+    100176: Cylinder071
+    100178: Cylinder072
+    100180: Cylinder073
+    100182: Cylinder074
+    100184: Cylinder075
+    100186: Cylinder076
+    100188: Cylinder077
+    100190: Cylinder078
+    100192: Cylinder079
+    100194: Cylinder080
+    100196: Cylinder080 1
+    100198: Cylinder081
+    100200: Cylinder081 1
+    100202: Cylinder082
+    100204: Cylinder082 1
+    100206: Cylinder083
+    100208: Cylinder083 1
+    100210: Cylinder084
+    100212: Cylinder084 1
+    100214: Cylinder085
+    100216: Cylinder085 1
+    100218: Cylinder086
+    100220: Cylinder087
+    100222: environmentFog002
+    100224: environmentFog002 1
+    100226: environmentFog002 10
+    100228: environmentFog002 11
+    100230: environmentFog002 12
+    100232: environmentFog002 13
+    100234: environmentFog002 14
+    100236: environmentFog002 15
+    100238: environmentFog002 2
+    100240: environmentFog002 3
+    100242: environmentFog002 4
+    100244: environmentFog002 5
+    100246: environmentFog002 6
+    100248: environmentFog002 7
+    100250: environmentFog002 8
+    100252: environmentFog002 9
+    100254: environmentFog003
+    100256: environmentFog003 1
+    100258: environmentFog004
+    100260: environmentFog004 1
+    100262: environmentFog005
+    100264: environmentFog006
+    100266: environmentFog007
+    100268: environmentFog008
+    100270: environmentFog1
+    100272: environmentFog1 1
+    100274: environmentFog1 2
+    100276: environmentFog1 3
+    100278: environmentFog1 4
+    100280: environmentFog1 5
+    100282: footrest
+    100284: Gengon026
+    100286: Gengon028
+    100288: Gengon039
+    100290: Gengon040
+    100292: Gengon041
+    100294: Gengon042
+    100296: Group001
+    100298: Group002
+    100300: Group003
+    100302: Group004
+    100304: Group005
+    100306: Group006
+    100308: Group007
+    100310: Group008
+    100312: Group009
+    100314: Group010
+    100316: Group011
+    100318: Group012
+    100320: Group015
+    100322: Group016
+    100324: Group017
+    100326: Group018
+    100328: Group020
+    100330: Group021
+    100332: Group022
+    100334: Group023
+    100336: Group024
+    100338: Group025
+    100340: Group026
+    100342: Group027
+    100344: Group028
+    100346: Group029
+    100348: Group030
+    100350: Group031
+    100352: Group032
+    100354: Helix001
+    100356: Helix002
+    100358: Helix003
+    100360: Helix004
+    100362: light006
+    100364: light007
+    100366: light008
+    100368: light009
+    100370: Line001
+    100372: Line001 1
+    100374: Line002
+    100376: Line003
+    100378: Line004
+    100380: Line004 1
+    100382: Line005
+    100384: Line005 1
+    100386: Line006
+    100388: Line006 1
+    100390: Line007
+    100392: Line008
+    100394: Line008 1
+    100396: Line009
+    100398: Line009 1
+    100400: Line010
+    100402: Line010 1
+    100404: Line011
+    100406: Line011 1
+    100408: Line012
+    100410: Line012 1
+    100412: Line013
+    100414: Line013 1
+    100416: Line014
+    100418: Line014 1
+    100420: Line015
+    100422: Line015 1
+    100424: Line016
+    100426: Line016 1
+    100428: Line017
+    100430: Line017 1
+    100432: Line018
+    100434: Line019
+    100436: Line020
+    100438: Line021
+    100440: Line022
+    100442: Line023
+    100444: Line024
+    100446: Line025
+    100448: Line026
+    100450: Line027
+    100452: Line028
+    100454: Line029
+    100456: Line030
+    100458: Line1459
+    100460: Line1462
+    100462: Line1463
+    100464: Line1464
+    100466: Line1484
+    100468: Line1485
+    100470: Line1492
+    100472: Line1493
+    100474: Line1498
+    100476: Line1499
+    100478: Line1500
+    100480: Line1502
+    100482: Line1503
+    100484: Line1504
+    100486: Line1505
+    100488: Line1506
+    100490: Line1507
+    100492: Line1508
+    100494: Line1509
+    100496: Line1510
+    100498: Line1513
+    100500: Line1514
+    100502: Line1515
+    100504: Line1518
+    100506: Line1519
+    100508: Line1527
+    100510: MIRROR
+    100512: MIRROR002
+    100514: Object001
+    100516: Object006
+    100518: Object007
+    100520: Object008
+    100522: Object009
+    100524: Object010
+    100526: Object023
+    100528: Object024
+    100530: Object025
+    100532: Object026
+    100534: place3dTexture003
+    100536: place3dTexture003 1
+    100538: place3dTexture003 10
+    100540: place3dTexture003 11
+    100542: place3dTexture003 12
+    100544: place3dTexture003 13
+    100546: place3dTexture003 14
+    100548: place3dTexture003 15
+    100550: place3dTexture003 2
+    100552: place3dTexture003 3
+    100554: place3dTexture003 4
+    100556: place3dTexture003 5
+    100558: place3dTexture003 6
+    100560: place3dTexture003 7
+    100562: place3dTexture003 8
+    100564: place3dTexture003 9
+    100566: place3dTexture004
+    100568: place3dTexture004 1
+    100570: place3dTexture004 10
+    100572: place3dTexture004 11
+    100574: place3dTexture004 12
+    100576: place3dTexture004 13
+    100578: place3dTexture004 14
+    100580: place3dTexture004 15
+    100582: place3dTexture004 2
+    100584: place3dTexture004 3
+    100586: place3dTexture004 4
+    100588: place3dTexture004 5
+    100590: place3dTexture004 6
+    100592: place3dTexture004 7
+    100594: place3dTexture004 8
+    100596: place3dTexture004 9
+    100598: place3dTexture005
+    100600: place3dTexture005 1
+    100602: place3dTexture006
+    100604: place3dTexture006 1
+    100606: place3dTexture007
+    100608: place3dTexture007 1
+    100610: place3dTexture008
+    100612: place3dTexture008 1
+    100614: place3dTexture009
+    100616: place3dTexture010
+    100618: place3dTexture011
+    100620: place3dTexture012
+    100622: place3dTexture013
+    100624: place3dTexture014
+    100626: place3dTexture015
+    100628: place3dTexture016
+    100630: place3dTexture1
+    100632: place3dTexture1 1
+    100634: place3dTexture1 2
+    100636: place3dTexture1 3
+    100638: place3dTexture1 4
+    100640: place3dTexture1 5
+    100642: place3dTexture2
+    100644: place3dTexture2 1
+    100646: place3dTexture2 2
+    100648: place3dTexture2 3
+    100650: place3dTexture2 4
+    100652: place3dTexture2 5
+    100654: Plane001
+    100656: Plane005
+    100658: Plane006
+    100660: Plane010
+    100662: Plane012
+    100664: Plane013
+    100666: Plane016
+    100668: Plane017
+    100670: Plane017 1
+    100672: Plane018
+    100674: Plane019
+    100676: Plane020
+    100678: Plane021
+    100680: Plane023
+    100682: Plane030
+    100684: Plane058
+    100686: Plane064
+    100688: Plane079
+    100690: Plane080
+    100692: Plane081
+    100694: Plane082
+    100696: Plane083
+    100698: Plane084
+    100700: Plane085
+    100702: Plane086
+    100704: Plane087
+    100706: Plane088
+    100708: Plane089
+    100710: Plane090
+    100712: Plane091
+    100714: Plane092
+    100716: Plane093
+    100718: Plane094
+    100720: Plane095
+    100722: Plane096
+    100724: Plane097
+    100726: Plane098
+    100728: Plane099
+    100730: Plane100
+    100732: Plane101
+    100734: Plane102
+    100736: Plane103
+    100738: Plane104
+    100740: Plane105
+    100742: Plane106
+    100744: Plane107
+    100746: Plane108
+    100748: Plane109
+    100750: Plane110
+    100752: Plane111
+    100754: Plane112
+    100756: Plane113
+    100758: Plane114
+    100760: Plane115
+    100762: Plane116
+    100764: Plane117
+    100766: Plane118
+    100768: Plane119
+    100770: Plane120
+    100772: Plane121
+    100774: Plane122
+    100776: Plane123
+    100778: Plane124
+    100780: Plane125
+    100782: Plane126
+    100784: Plane127
+    100786: Plane128
+    100788: Plane129
+    100790: Plane130
+    100792: Plane131
+    100794: Plane132
+    100796: Plane133
+    100798: Plane134
+    100800: Plane135
+    100802: Plane136
+    100804: Plane137
+    100806: Plane138
+    100808: Plane139
+    100810: Plane140
+    100812: Plane141
+    100814: Plane142
+    100816: Plane143
+    100818: Plane144
+    100820: Plane145
+    100822: Plane146
+    100824: Plane147
+    100826: Plane148
+    100828: Plane149
+    100830: Plane150
+    100832: Plane151
+    100834: Plane152
+    100836: Plane153
+    100838: Plane154
+    100840: Plane155
+    100842: Plane156
+    100844: Plane157
+    100846: Plane158
+    100848: Plane159
+    100850: Plane160
+    100852: Plane161
+    100854: Plane162
+    100856: Plane163
+    100858: Plane164
+    100860: Plane165
+    100862: Plane166
+    100864: Plane167
+    100866: Plane168
+    100868: Plane169
+    100870: Plane170
+    100872: Plane171
+    100874: Plane172
+    100876: Plane173
+    100878: Plane174
+    100880: Plane175
+    100882: Plane179
+    100884: Plane184
+    100886: Plane185
+    100888: Plane186
+    100890: Plane187
+    100892: Plane188
+    100894: Plane189
+    100896: Plane190
+    100898: Plane191
+    100900: Plane192
+    100902: Plane193
+    100904: Plane194
+    100906: Plane196
+    100908: Plane219
+    100910: Plane226
+    100912: Plane227
+    100914: Plane228
+    100916: //RootNode
+    100918: Rectangle001
+    100920: Rectangle002
+    100922: Rectangle004
+    100924: RIM
+    100926: RIM001
+    100928: Sphere001
+    100930: Sphere002
+    100932: Sphere005
+    100934: Sphere006
+    100936: Sphere007
+    100938: Sphere008
+    100940: stanmd
+    100942: SUS
+    100944: SUS001
+    100946: Text005
+    100948: Torus001
+    100950: Torus002
+    100952: Tube001
+    100954: Tube002
+    100956: Tube003
+    100958: Tube004
+    100960: Tube007
+    100962: Tube008
+    100964: Tube035
+    100966: Tube037
+    100968: VRayLight001
+    100970: VRayLight002
+    100972: VRayLight003
+    100974: "\xA1\xA1\xD7\xFD\xD7\xFB"
+    100976: "\xA1\xA1\xD7\xFD\xD7\xFB 1"
+    100978: "\xA1\xA1\xD7\xFD\xD7\xFB 10"
+    100980: "\xA1\xA1\xD7\xFD\xD7\xFB 2"
+    100982: "\xA1\xA1\xD7\xFD\xD7\xFB 3"
+    100984: "\xA1\xA1\xD7\xFD\xD7\xFB 4"
+    100986: "\xA1\xA1\xD7\xFD\xD7\xFB 5"
+    100988: "\xA1\xA1\xD7\xFD\xD7\xFB 6"
+    100990: "\xA1\xA1\xD7\xFD\xD7\xFB 7"
+    100992: "\xA1\xA1\xD7\xFD\xD7\xFB 8"
+    100994: "\xA1\xA1\xD7\xFD\xD7\xFB 9"
+    100996: "\xA1\xA1\xD7\xFD\xD7\xFB001"
+    100998: "\xA1\xA1\xD7\xFD\xD7\xFB001 1"
+    101000: "\xA1\xA1\xD7\xFD\xD7\xFB001 10"
+    101002: "\xA1\xA1\xD7\xFD\xD7\xFB001 11"
+    101004: "\xA1\xA1\xD7\xFD\xD7\xFB001 12"
+    101006: "\xA1\xA1\xD7\xFD\xD7\xFB001 13"
+    101008: "\xA1\xA1\xD7\xFD\xD7\xFB001 14"
+    101010: "\xA1\xA1\xD7\xFD\xD7\xFB001 15"
+    101012: "\xA1\xA1\xD7\xFD\xD7\xFB001 2"
+    101014: "\xA1\xA1\xD7\xFD\xD7\xFB001 3"
+    101016: "\xA1\xA1\xD7\xFD\xD7\xFB001 4"
+    101018: "\xA1\xA1\xD7\xFD\xD7\xFB001 5"
+    101020: "\xA1\xA1\xD7\xFD\xD7\xFB001 6"
+    101022: "\xA1\xA1\xD7\xFD\xD7\xFB001 7"
+    101024: "\xA1\xA1\xD7\xFD\xD7\xFB001 8"
+    101026: "\xA1\xA1\xD7\xFD\xD7\xFB001 9"
+    101028: "\xA1\xA1\xD7\xFD\xD7\xFB002"
+    101030: "\xA1\xA1\xD7\xFD\xD7\xFB002 1"
+    101032: "\xA1\xA1\xD7\xFD\xD7\xFB003"
+    101034: "\xA1\xA1\xD7\xFD\xD7\xFB003 1"
+    101036: "\xA1\xA1\xD7\xFD\xD7\xFB004"
+    101038: "\xA1\xA1\xD7\xFD\xD7\xFB005"
+    101040: "\xA1\xA1\xD7\xFD\xD7\xFB006"
+    101042: "\xA1\xA1\xD7\xFD\xD7\xFB007"
+    101044: "\xD7\xFE\xD7\xFC"
+    101046: "\xD7\xFE\xD7\xFC 1"
+    101048: "\xD7\xFE\xD7\xFC 10"
+    101050: "\xD7\xFE\xD7\xFC 2"
+    101052: "\xD7\xFE\xD7\xFC 3"
+    101054: "\xD7\xFE\xD7\xFC 4"
+    101056: "\xD7\xFE\xD7\xFC 5"
+    101058: "\xD7\xFE\xD7\xFC 6"
+    101060: "\xD7\xFE\xD7\xFC 7"
+    101062: "\xD7\xFE\xD7\xFC 8"
+    101064: "\xD7\xFE\xD7\xFC 9"
+    101066: "\xD7\xFE\xD7\xFC001"
+    101068: "\xD7\xFE\xD7\xFC001 1"
+    101070: "\xD7\xFE\xD7\xFC001 10"
+    101072: "\xD7\xFE\xD7\xFC001 11"
+    101074: "\xD7\xFE\xD7\xFC001 12"
+    101076: "\xD7\xFE\xD7\xFC001 13"
+    101078: "\xD7\xFE\xD7\xFC001 14"
+    101080: "\xD7\xFE\xD7\xFC001 15"
+    101082: "\xD7\xFE\xD7\xFC001 2"
+    101084: "\xD7\xFE\xD7\xFC001 3"
+    101086: "\xD7\xFE\xD7\xFC001 4"
+    101088: "\xD7\xFE\xD7\xFC001 5"
+    101090: "\xD7\xFE\xD7\xFC001 6"
+    101092: "\xD7\xFE\xD7\xFC001 7"
+    101094: "\xD7\xFE\xD7\xFC001 8"
+    101096: "\xD7\xFE\xD7\xFC001 9"
+    101098: "\xD7\xFE\xD7\xFC002"
+    101100: "\xD7\xFE\xD7\xFC002 1"
+    101102: "\xD7\xFE\xD7\xFC003"
+    101104: "\xD7\xFE\xD7\xFC003 1"
+    101106: "\xD7\xFE\xD7\xFC004"
+    101108: "\xD7\xFE\xD7\xFC005"
+    101110: "\xD7\xFE\xD7\xFC006"
+    101112: "\xD7\xFE\xD7\xFC007"
+    101114: Plane178
+    101116: "\xA1\xA1\xD7\xFD\xD7\xFB008"
+    101118: "\xD7\xFE\xD7\xFC008"
+    400000: Box001
+    400002: Box002
+    400004: Box003
+    400006: Box004
+    400008: Box005
+    400010: Box006
+    400012: Box007
+    400014: Box009
+    400016: Box010
+    400018: Box024
+    400020: Box025
+    400022: Box026
+    400024: Box027
+    400026: Box028
+    400028: Box029
+    400030: Box030
+    400032: Box031
+    400034: Box032
+    400036: Box035
+    400038: Box036
+    400040: Cylinder001
+    400042: Cylinder002
+    400044: Cylinder003
+    400046: Cylinder004
+    400048: Cylinder005
+    400050: Cylinder006
+    400052: Cylinder007
+    400054: Cylinder008
+    400056: Cylinder009
+    400058: Cylinder010
+    400060: Cylinder011
+    400062: Cylinder012
+    400064: Cylinder013
+    400066: Cylinder014
+    400068: Cylinder015
+    400070: Cylinder016
+    400072: Cylinder017
+    400074: Cylinder018
+    400076: Cylinder019
+    400078: Cylinder020
+    400080: Cylinder021
+    400082: Cylinder022
+    400084: Cylinder023
+    400086: Cylinder024
+    400088: Cylinder025
+    400090: Cylinder026
+    400092: Cylinder031
+    400094: Cylinder032
+    400096: Cylinder033
+    400098: Cylinder033 1
+    400100: Cylinder034
+    400102: Cylinder034 1
+    400104: Cylinder035
+    400106: Cylinder036
+    400108: Cylinder037
+    400110: Cylinder038
+    400112: Cylinder039
+    400114: Cylinder040
+    400116: Cylinder040 1
+    400118: Cylinder042
+    400120: Cylinder043
+    400122: Cylinder044
+    400124: Cylinder045
+    400126: Cylinder046
+    400128: Cylinder047
+    400130: Cylinder048
+    400132: Cylinder049
+    400134: Cylinder050
+    400136: Cylinder051
+    400138: Cylinder052
+    400140: Cylinder053
+    400142: Cylinder054
+    400144: Cylinder055
+    400146: Cylinder056
+    400148: Cylinder057
+    400150: Cylinder058
+    400152: Cylinder059
+    400154: Cylinder060
+    400156: Cylinder061
+    400158: Cylinder062
+    400160: Cylinder063
+    400162: Cylinder064
+    400164: Cylinder065
+    400166: Cylinder066
+    400168: Cylinder067
+    400170: Cylinder068
+    400172: Cylinder069
+    400174: Cylinder070
+    400176: Cylinder071
+    400178: Cylinder072
+    400180: Cylinder073
+    400182: Cylinder074
+    400184: Cylinder075
+    400186: Cylinder076
+    400188: Cylinder077
+    400190: Cylinder078
+    400192: Cylinder079
+    400194: Cylinder080
+    400196: Cylinder080 1
+    400198: Cylinder081
+    400200: Cylinder081 1
+    400202: Cylinder082
+    400204: Cylinder082 1
+    400206: Cylinder083
+    400208: Cylinder083 1
+    400210: Cylinder084
+    400212: Cylinder084 1
+    400214: Cylinder085
+    400216: Cylinder085 1
+    400218: Cylinder086
+    400220: Cylinder087
+    400222: environmentFog002
+    400224: environmentFog002 1
+    400226: environmentFog002 10
+    400228: environmentFog002 11
+    400230: environmentFog002 12
+    400232: environmentFog002 13
+    400234: environmentFog002 14
+    400236: environmentFog002 15
+    400238: environmentFog002 2
+    400240: environmentFog002 3
+    400242: environmentFog002 4
+    400244: environmentFog002 5
+    400246: environmentFog002 6
+    400248: environmentFog002 7
+    400250: environmentFog002 8
+    400252: environmentFog002 9
+    400254: environmentFog003
+    400256: environmentFog003 1
+    400258: environmentFog004
+    400260: environmentFog004 1
+    400262: environmentFog005
+    400264: environmentFog006
+    400266: environmentFog007
+    400268: environmentFog008
+    400270: environmentFog1
+    400272: environmentFog1 1
+    400274: environmentFog1 2
+    400276: environmentFog1 3
+    400278: environmentFog1 4
+    400280: environmentFog1 5
+    400282: footrest
+    400284: Gengon026
+    400286: Gengon028
+    400288: Gengon039
+    400290: Gengon040
+    400292: Gengon041
+    400294: Gengon042
+    400296: Group001
+    400298: Group002
+    400300: Group003
+    400302: Group004
+    400304: Group005
+    400306: Group006
+    400308: Group007
+    400310: Group008
+    400312: Group009
+    400314: Group010
+    400316: Group011
+    400318: Group012
+    400320: Group015
+    400322: Group016
+    400324: Group017
+    400326: Group018
+    400328: Group020
+    400330: Group021
+    400332: Group022
+    400334: Group023
+    400336: Group024
+    400338: Group025
+    400340: Group026
+    400342: Group027
+    400344: Group028
+    400346: Group029
+    400348: Group030
+    400350: Group031
+    400352: Group032
+    400354: Helix001
+    400356: Helix002
+    400358: Helix003
+    400360: Helix004
+    400362: light006
+    400364: light007
+    400366: light008
+    400368: light009
+    400370: Line001
+    400372: Line001 1
+    400374: Line002
+    400376: Line003
+    400378: Line004
+    400380: Line004 1
+    400382: Line005
+    400384: Line005 1
+    400386: Line006
+    400388: Line006 1
+    400390: Line007
+    400392: Line008
+    400394: Line008 1
+    400396: Line009
+    400398: Line009 1
+    400400: Line010
+    400402: Line010 1
+    400404: Line011
+    400406: Line011 1
+    400408: Line012
+    400410: Line012 1
+    400412: Line013
+    400414: Line013 1
+    400416: Line014
+    400418: Line014 1
+    400420: Line015
+    400422: Line015 1
+    400424: Line016
+    400426: Line016 1
+    400428: Line017
+    400430: Line017 1
+    400432: Line018
+    400434: Line019
+    400436: Line020
+    400438: Line021
+    400440: Line022
+    400442: Line023
+    400444: Line024
+    400446: Line025
+    400448: Line026
+    400450: Line027
+    400452: Line028
+    400454: Line029
+    400456: Line030
+    400458: Line1459
+    400460: Line1462
+    400462: Line1463
+    400464: Line1464
+    400466: Line1484
+    400468: Line1485
+    400470: Line1492
+    400472: Line1493
+    400474: Line1498
+    400476: Line1499
+    400478: Line1500
+    400480: Line1502
+    400482: Line1503
+    400484: Line1504
+    400486: Line1505
+    400488: Line1506
+    400490: Line1507
+    400492: Line1508
+    400494: Line1509
+    400496: Line1510
+    400498: Line1513
+    400500: Line1514
+    400502: Line1515
+    400504: Line1518
+    400506: Line1519
+    400508: Line1527
+    400510: MIRROR
+    400512: MIRROR002
+    400514: Object001
+    400516: Object006
+    400518: Object007
+    400520: Object008
+    400522: Object009
+    400524: Object010
+    400526: Object023
+    400528: Object024
+    400530: Object025
+    400532: Object026
+    400534: place3dTexture003
+    400536: place3dTexture003 1
+    400538: place3dTexture003 10
+    400540: place3dTexture003 11
+    400542: place3dTexture003 12
+    400544: place3dTexture003 13
+    400546: place3dTexture003 14
+    400548: place3dTexture003 15
+    400550: place3dTexture003 2
+    400552: place3dTexture003 3
+    400554: place3dTexture003 4
+    400556: place3dTexture003 5
+    400558: place3dTexture003 6
+    400560: place3dTexture003 7
+    400562: place3dTexture003 8
+    400564: place3dTexture003 9
+    400566: place3dTexture004
+    400568: place3dTexture004 1
+    400570: place3dTexture004 10
+    400572: place3dTexture004 11
+    400574: place3dTexture004 12
+    400576: place3dTexture004 13
+    400578: place3dTexture004 14
+    400580: place3dTexture004 15
+    400582: place3dTexture004 2
+    400584: place3dTexture004 3
+    400586: place3dTexture004 4
+    400588: place3dTexture004 5
+    400590: place3dTexture004 6
+    400592: place3dTexture004 7
+    400594: place3dTexture004 8
+    400596: place3dTexture004 9
+    400598: place3dTexture005
+    400600: place3dTexture005 1
+    400602: place3dTexture006
+    400604: place3dTexture006 1
+    400606: place3dTexture007
+    400608: place3dTexture007 1
+    400610: place3dTexture008
+    400612: place3dTexture008 1
+    400614: place3dTexture009
+    400616: place3dTexture010
+    400618: place3dTexture011
+    400620: place3dTexture012
+    400622: place3dTexture013
+    400624: place3dTexture014
+    400626: place3dTexture015
+    400628: place3dTexture016
+    400630: place3dTexture1
+    400632: place3dTexture1 1
+    400634: place3dTexture1 2
+    400636: place3dTexture1 3
+    400638: place3dTexture1 4
+    400640: place3dTexture1 5
+    400642: place3dTexture2
+    400644: place3dTexture2 1
+    400646: place3dTexture2 2
+    400648: place3dTexture2 3
+    400650: place3dTexture2 4
+    400652: place3dTexture2 5
+    400654: Plane001
+    400656: Plane005
+    400658: Plane006
+    400660: Plane010
+    400662: Plane012
+    400664: Plane013
+    400666: Plane016
+    400668: Plane017
+    400670: Plane017 1
+    400672: Plane018
+    400674: Plane019
+    400676: Plane020
+    400678: Plane021
+    400680: Plane023
+    400682: Plane030
+    400684: Plane058
+    400686: Plane064
+    400688: Plane079
+    400690: Plane080
+    400692: Plane081
+    400694: Plane082
+    400696: Plane083
+    400698: Plane084
+    400700: Plane085
+    400702: Plane086
+    400704: Plane087
+    400706: Plane088
+    400708: Plane089
+    400710: Plane090
+    400712: Plane091
+    400714: Plane092
+    400716: Plane093
+    400718: Plane094
+    400720: Plane095
+    400722: Plane096
+    400724: Plane097
+    400726: Plane098
+    400728: Plane099
+    400730: Plane100
+    400732: Plane101
+    400734: Plane102
+    400736: Plane103
+    400738: Plane104
+    400740: Plane105
+    400742: Plane106
+    400744: Plane107
+    400746: Plane108
+    400748: Plane109
+    400750: Plane110
+    400752: Plane111
+    400754: Plane112
+    400756: Plane113
+    400758: Plane114
+    400760: Plane115
+    400762: Plane116
+    400764: Plane117
+    400766: Plane118
+    400768: Plane119
+    400770: Plane120
+    400772: Plane121
+    400774: Plane122
+    400776: Plane123
+    400778: Plane124
+    400780: Plane125
+    400782: Plane126
+    400784: Plane127
+    400786: Plane128
+    400788: Plane129
+    400790: Plane130
+    400792: Plane131
+    400794: Plane132
+    400796: Plane133
+    400798: Plane134
+    400800: Plane135
+    400802: Plane136
+    400804: Plane137
+    400806: Plane138
+    400808: Plane139
+    400810: Plane140
+    400812: Plane141
+    400814: Plane142
+    400816: Plane143
+    400818: Plane144
+    400820: Plane145
+    400822: Plane146
+    400824: Plane147
+    400826: Plane148
+    400828: Plane149
+    400830: Plane150
+    400832: Plane151
+    400834: Plane152
+    400836: Plane153
+    400838: Plane154
+    400840: Plane155
+    400842: Plane156
+    400844: Plane157
+    400846: Plane158
+    400848: Plane159
+    400850: Plane160
+    400852: Plane161
+    400854: Plane162
+    400856: Plane163
+    400858: Plane164
+    400860: Plane165
+    400862: Plane166
+    400864: Plane167
+    400866: Plane168
+    400868: Plane169
+    400870: Plane170
+    400872: Plane171
+    400874: Plane172
+    400876: Plane173
+    400878: Plane174
+    400880: Plane175
+    400882: Plane179
+    400884: Plane184
+    400886: Plane185
+    400888: Plane186
+    400890: Plane187
+    400892: Plane188
+    400894: Plane189
+    400896: Plane190
+    400898: Plane191
+    400900: Plane192
+    400902: Plane193
+    400904: Plane194
+    400906: Plane196
+    400908: Plane219
+    400910: Plane226
+    400912: Plane227
+    400914: Plane228
+    400916: //RootNode
+    400918: Rectangle001
+    400920: Rectangle002
+    400922: Rectangle004
+    400924: RIM
+    400926: RIM001
+    400928: Sphere001
+    400930: Sphere002
+    400932: Sphere005
+    400934: Sphere006
+    400936: Sphere007
+    400938: Sphere008
+    400940: stanmd
+    400942: SUS
+    400944: SUS001
+    400946: Text005
+    400948: Torus001
+    400950: Torus002
+    400952: Tube001
+    400954: Tube002
+    400956: Tube003
+    400958: Tube004
+    400960: Tube007
+    400962: Tube008
+    400964: Tube035
+    400966: Tube037
+    400968: VRayLight001
+    400970: VRayLight002
+    400972: VRayLight003
+    400974: "\xA1\xA1\xD7\xFD\xD7\xFB"
+    400976: "\xA1\xA1\xD7\xFD\xD7\xFB 1"
+    400978: "\xA1\xA1\xD7\xFD\xD7\xFB 10"
+    400980: "\xA1\xA1\xD7\xFD\xD7\xFB 2"
+    400982: "\xA1\xA1\xD7\xFD\xD7\xFB 3"
+    400984: "\xA1\xA1\xD7\xFD\xD7\xFB 4"
+    400986: "\xA1\xA1\xD7\xFD\xD7\xFB 5"
+    400988: "\xA1\xA1\xD7\xFD\xD7\xFB 6"
+    400990: "\xA1\xA1\xD7\xFD\xD7\xFB 7"
+    400992: "\xA1\xA1\xD7\xFD\xD7\xFB 8"
+    400994: "\xA1\xA1\xD7\xFD\xD7\xFB 9"
+    400996: "\xA1\xA1\xD7\xFD\xD7\xFB001"
+    400998: "\xA1\xA1\xD7\xFD\xD7\xFB001 1"
+    401000: "\xA1\xA1\xD7\xFD\xD7\xFB001 10"
+    401002: "\xA1\xA1\xD7\xFD\xD7\xFB001 11"
+    401004: "\xA1\xA1\xD7\xFD\xD7\xFB001 12"
+    401006: "\xA1\xA1\xD7\xFD\xD7\xFB001 13"
+    401008: "\xA1\xA1\xD7\xFD\xD7\xFB001 14"
+    401010: "\xA1\xA1\xD7\xFD\xD7\xFB001 15"
+    401012: "\xA1\xA1\xD7\xFD\xD7\xFB001 2"
+    401014: "\xA1\xA1\xD7\xFD\xD7\xFB001 3"
+    401016: "\xA1\xA1\xD7\xFD\xD7\xFB001 4"
+    401018: "\xA1\xA1\xD7\xFD\xD7\xFB001 5"
+    401020: "\xA1\xA1\xD7\xFD\xD7\xFB001 6"
+    401022: "\xA1\xA1\xD7\xFD\xD7\xFB001 7"
+    401024: "\xA1\xA1\xD7\xFD\xD7\xFB001 8"
+    401026: "\xA1\xA1\xD7\xFD\xD7\xFB001 9"
+    401028: "\xA1\xA1\xD7\xFD\xD7\xFB002"
+    401030: "\xA1\xA1\xD7\xFD\xD7\xFB002 1"
+    401032: "\xA1\xA1\xD7\xFD\xD7\xFB003"
+    401034: "\xA1\xA1\xD7\xFD\xD7\xFB003 1"
+    401036: "\xA1\xA1\xD7\xFD\xD7\xFB004"
+    401038: "\xA1\xA1\xD7\xFD\xD7\xFB005"
+    401040: "\xA1\xA1\xD7\xFD\xD7\xFB006"
+    401042: "\xA1\xA1\xD7\xFD\xD7\xFB007"
+    401044: "\xD7\xFE\xD7\xFC"
+    401046: "\xD7\xFE\xD7\xFC 1"
+    401048: "\xD7\xFE\xD7\xFC 10"
+    401050: "\xD7\xFE\xD7\xFC 2"
+    401052: "\xD7\xFE\xD7\xFC 3"
+    401054: "\xD7\xFE\xD7\xFC 4"
+    401056: "\xD7\xFE\xD7\xFC 5"
+    401058: "\xD7\xFE\xD7\xFC 6"
+    401060: "\xD7\xFE\xD7\xFC 7"
+    401062: "\xD7\xFE\xD7\xFC 8"
+    401064: "\xD7\xFE\xD7\xFC 9"
+    401066: "\xD7\xFE\xD7\xFC001"
+    401068: "\xD7\xFE\xD7\xFC001 1"
+    401070: "\xD7\xFE\xD7\xFC001 10"
+    401072: "\xD7\xFE\xD7\xFC001 11"
+    401074: "\xD7\xFE\xD7\xFC001 12"
+    401076: "\xD7\xFE\xD7\xFC001 13"
+    401078: "\xD7\xFE\xD7\xFC001 14"
+    401080: "\xD7\xFE\xD7\xFC001 15"
+    401082: "\xD7\xFE\xD7\xFC001 2"
+    401084: "\xD7\xFE\xD7\xFC001 3"
+    401086: "\xD7\xFE\xD7\xFC001 4"
+    401088: "\xD7\xFE\xD7\xFC001 5"
+    401090: "\xD7\xFE\xD7\xFC001 6"
+    401092: "\xD7\xFE\xD7\xFC001 7"
+    401094: "\xD7\xFE\xD7\xFC001 8"
+    401096: "\xD7\xFE\xD7\xFC001 9"
+    401098: "\xD7\xFE\xD7\xFC002"
+    401100: "\xD7\xFE\xD7\xFC002 1"
+    401102: "\xD7\xFE\xD7\xFC003"
+    401104: "\xD7\xFE\xD7\xFC003 1"
+    401106: "\xD7\xFE\xD7\xFC004"
+    401108: "\xD7\xFE\xD7\xFC005"
+    401110: "\xD7\xFE\xD7\xFC006"
+    401112: "\xD7\xFE\xD7\xFC007"
+    401114: Plane178
+    401116: "\xA1\xA1\xD7\xFD\xD7\xFB008"
+    401118: "\xD7\xFE\xD7\xFC008"
+    2100000: 19 - Default
+    2100002: 01 - Dasdefault
+    2100004: 01 - Dasdasefault
+    2100006: 02 - Default
+    2100008: 11 - Default
+    2100010: 01 - Deasdfault
+    2100012: MATT
+    2100014: 01 - Defauasdlt
+    2100016: BLACK SHINY
+    2100018: 07 - Defakjgult
+    2100020: No Name
+    2100022: TYRE
+    2100024: SOVEads
+    2100026: SOVE
+    2100028: 15 - Defadsault
+    2100030: 11 - Dkgefault
+    2100032: 01 - Deasdfaulast
+    2100034: 'Material #6'
+    2100036: 'Material #9'
+    2100038: 'Material #84'
+    2100040: 'Material #14'
+    2100042: 'Material #27'
+    2100044: 'Material #7'
+    2100046: YELLOW
+    2100048: 'Material #41'
+    2100050: 'Material #47'
+    2100052: 'Material #85'
+    2100054: 'Material #59'
+    2100056: 'Material #48'
+    2100058: 'Material #43'
+    2100060: 'Material #42'
+    2100062: 'Material #73'
+    2100064: 'Material #39'
+    2100066: 'Material #69'
+    2100068: 'Material #1'
+    2100070: 'Material #50'
+    2100072: 'Material #70'
+    2100074: GLASS TEXTURE
+    2100076: 'Material #94'
+    2100078: 16 - Default
+    2100080: SILVER
+    2100082: 'Material #100'
+    2100084: 10 - Default
+    2100086: RAISE INVERT
+    2100088: OKINAWA FRONT
+    2100090: OKINAWA BACK
+    2100092: 'Material #112'
+    2300000: Box001
+    2300002: Box002
+    2300004: Box003
+    2300006: Box004
+    2300008: Box005
+    2300010: Box006
+    2300012: Box007
+    2300014: Box009
+    2300016: Box010
+    2300018: Box024
+    2300020: Box025
+    2300022: Box026
+    2300024: Box027
+    2300026: Box028
+    2300028: Box029
+    2300030: Box030
+    2300032: Box031
+    2300034: Box032
+    2300036: Box035
+    2300038: Box036
+    2300040: Cylinder001
+    2300042: Cylinder002
+    2300044: Cylinder003
+    2300046: Cylinder004
+    2300048: Cylinder005
+    2300050: Cylinder006
+    2300052: Cylinder007
+    2300054: Cylinder008
+    2300056: Cylinder009
+    2300058: Cylinder010
+    2300060: Cylinder011
+    2300062: Cylinder012
+    2300064: Cylinder013
+    2300066: Cylinder014
+    2300068: Cylinder015
+    2300070: Cylinder016
+    2300072: Cylinder017
+    2300074: Cylinder018
+    2300076: Cylinder019
+    2300078: Cylinder020
+    2300080: Cylinder021
+    2300082: Cylinder022
+    2300084: Cylinder023
+    2300086: Cylinder024
+    2300088: Cylinder025
+    2300090: Cylinder026
+    2300092: Cylinder031
+    2300094: Cylinder032
+    2300096: Cylinder033
+    2300098: Cylinder033 1
+    2300100: Cylinder034
+    2300102: Cylinder034 1
+    2300104: Cylinder035
+    2300106: Cylinder036
+    2300108: Cylinder037
+    2300110: Cylinder038
+    2300112: Cylinder039
+    2300114: Cylinder040
+    2300116: Cylinder040 1
+    2300118: Cylinder042
+    2300120: Cylinder043
+    2300122: Cylinder044
+    2300124: Cylinder045
+    2300126: Cylinder046
+    2300128: Cylinder047
+    2300130: Cylinder048
+    2300132: Cylinder049
+    2300134: Cylinder050
+    2300136: Cylinder051
+    2300138: Cylinder052
+    2300140: Cylinder053
+    2300142: Cylinder054
+    2300144: Cylinder055
+    2300146: Cylinder056
+    2300148: Cylinder057
+    2300150: Cylinder058
+    2300152: Cylinder059
+    2300154: Cylinder060
+    2300156: Cylinder061
+    2300158: Cylinder062
+    2300160: Cylinder063
+    2300162: Cylinder064
+    2300164: Cylinder065
+    2300166: Cylinder066
+    2300168: Cylinder067
+    2300170: Cylinder068
+    2300172: Cylinder069
+    2300174: Cylinder070
+    2300176: Cylinder071
+    2300178: Cylinder072
+    2300180: Cylinder073
+    2300182: Cylinder074
+    2300184: Cylinder075
+    2300186: Cylinder076
+    2300188: Cylinder077
+    2300190: Cylinder078
+    2300192: Cylinder079
+    2300194: Cylinder080
+    2300196: Cylinder080 1
+    2300198: Cylinder081
+    2300200: Cylinder081 1
+    2300202: Cylinder082
+    2300204: Cylinder082 1
+    2300206: Cylinder083
+    2300208: Cylinder083 1
+    2300210: Cylinder084
+    2300212: Cylinder084 1
+    2300214: Cylinder085
+    2300216: Cylinder085 1
+    2300218: Cylinder086
+    2300220: Cylinder087
+    2300222: Gengon026
+    2300224: Gengon028
+    2300226: Gengon039
+    2300228: Gengon040
+    2300230: Gengon041
+    2300232: Gengon042
+    2300234: Helix001
+    2300236: Helix002
+    2300238: Helix003
+    2300240: Line001
+    2300242: Line001 1
+    2300244: Line002
+    2300246: Line003
+    2300248: Line004
+    2300250: Line004 1
+    2300252: Line005
+    2300254: Line005 1
+    2300256: Line006
+    2300258: Line006 1
+    2300260: Line007
+    2300262: Line008
+    2300264: Line008 1
+    2300266: Line009
+    2300268: Line009 1
+    2300270: Line010
+    2300272: Line010 1
+    2300274: Line011
+    2300276: Line011 1
+    2300278: Line012
+    2300280: Line012 1
+    2300282: Line013
+    2300284: Line013 1
+    2300286: Line014
+    2300288: Line014 1
+    2300290: Line015
+    2300292: Line015 1
+    2300294: Line016
+    2300296: Line016 1
+    2300298: Line017
+    2300300: Line017 1
+    2300302: Line018
+    2300304: Line019
+    2300306: Line020
+    2300308: Line021
+    2300310: Line022
+    2300312: Line023
+    2300314: Line024
+    2300316: Line025
+    2300318: Line026
+    2300320: Line027
+    2300322: Line028
+    2300324: Line029
+    2300326: Line030
+    2300328: Line1459
+    2300330: Line1462
+    2300332: Line1463
+    2300334: Line1464
+    2300336: Line1484
+    2300338: Line1485
+    2300340: Line1492
+    2300342: Line1493
+    2300344: Line1498
+    2300346: Line1499
+    2300348: Line1500
+    2300350: Line1502
+    2300352: Line1503
+    2300354: Line1504
+    2300356: Line1505
+    2300358: Line1506
+    2300360: Line1507
+    2300362: Line1508
+    2300364: Line1509
+    2300366: Line1510
+    2300368: Line1513
+    2300370: Line1514
+    2300372: Line1515
+    2300374: Line1518
+    2300376: Line1519
+    2300378: Line1527
+    2300380: MIRROR
+    2300382: MIRROR002
+    2300384: Object001
+    2300386: Object006
+    2300388: Object007
+    2300390: Object008
+    2300392: Object009
+    2300394: Object010
+    2300396: Object023
+    2300398: Object024
+    2300400: Object025
+    2300402: Object026
+    2300404: Plane001
+    2300406: Plane005
+    2300408: Plane006
+    2300410: Plane010
+    2300412: Plane012
+    2300414: Plane013
+    2300416: Plane016
+    2300418: Plane017
+    2300420: Plane017 1
+    2300422: Plane018
+    2300424: Plane019
+    2300426: Plane020
+    2300428: Plane021
+    2300430: Plane023
+    2300432: Plane030
+    2300434: Plane058
+    2300436: Plane064
+    2300438: Plane079
+    2300440: Plane080
+    2300442: Plane081
+    2300444: Plane082
+    2300446: Plane083
+    2300448: Plane084
+    2300450: Plane085
+    2300452: Plane086
+    2300454: Plane087
+    2300456: Plane088
+    2300458: Plane089
+    2300460: Plane090
+    2300462: Plane091
+    2300464: Plane092
+    2300466: Plane093
+    2300468: Plane094
+    2300470: Plane095
+    2300472: Plane096
+    2300474: Plane097
+    2300476: Plane098
+    2300478: Plane099
+    2300480: Plane100
+    2300482: Plane101
+    2300484: Plane102
+    2300486: Plane103
+    2300488: Plane104
+    2300490: Plane105
+    2300492: Plane106
+    2300494: Plane107
+    2300496: Plane108
+    2300498: Plane109
+    2300500: Plane110
+    2300502: Plane111
+    2300504: Plane112
+    2300506: Plane113
+    2300508: Plane114
+    2300510: Plane115
+    2300512: Plane116
+    2300514: Plane117
+    2300516: Plane118
+    2300518: Plane119
+    2300520: Plane120
+    2300522: Plane121
+    2300524: Plane122
+    2300526: Plane123
+    2300528: Plane124
+    2300530: Plane125
+    2300532: Plane126
+    2300534: Plane127
+    2300536: Plane128
+    2300538: Plane129
+    2300540: Plane130
+    2300542: Plane131
+    2300544: Plane132
+    2300546: Plane133
+    2300548: Plane134
+    2300550: Plane135
+    2300552: Plane136
+    2300554: Plane137
+    2300556: Plane138
+    2300558: Plane139
+    2300560: Plane140
+    2300562: Plane141
+    2300564: Plane142
+    2300566: Plane143
+    2300568: Plane144
+    2300570: Plane145
+    2300572: Plane146
+    2300574: Plane147
+    2300576: Plane148
+    2300578: Plane149
+    2300580: Plane150
+    2300582: Plane151
+    2300584: Plane152
+    2300586: Plane153
+    2300588: Plane154
+    2300590: Plane155
+    2300592: Plane156
+    2300594: Plane157
+    2300596: Plane158
+    2300598: Plane159
+    2300600: Plane160
+    2300602: Plane161
+    2300604: Plane162
+    2300606: Plane163
+    2300608: Plane164
+    2300610: Plane165
+    2300612: Plane166
+    2300614: Plane167
+    2300616: Plane168
+    2300618: Plane169
+    2300620: Plane170
+    2300622: Plane171
+    2300624: Plane172
+    2300626: Plane173
+    2300628: Plane174
+    2300630: Plane175
+    2300632: Plane179
+    2300634: Plane184
+    2300636: Plane185
+    2300638: Plane186
+    2300640: Plane187
+    2300642: Plane188
+    2300644: Plane189
+    2300646: Plane190
+    2300648: Plane191
+    2300650: Plane192
+    2300652: Plane193
+    2300654: Plane194
+    2300656: Plane196
+    2300658: Plane219
+    2300660: Plane226
+    2300662: Plane227
+    2300664: Plane228
+    2300666: Rectangle001
+    2300668: Rectangle002
+    2300670: Rectangle004
+    2300672: Sphere001
+    2300674: Sphere002
+    2300676: Sphere005
+    2300678: Sphere006
+    2300680: Sphere007
+    2300682: Sphere008
+    2300684: Text005
+    2300686: Torus001
+    2300688: Torus002
+    2300690: Tube001
+    2300692: Tube002
+    2300694: Tube003
+    2300696: Tube004
+    2300698: Tube007
+    2300700: Tube008
+    2300702: Tube035
+    2300704: Tube037
+    2300706: Plane178
+    3300000: Box001
+    3300002: Box002
+    3300004: Box003
+    3300006: Box004
+    3300008: Box005
+    3300010: Box006
+    3300012: Box007
+    3300014: Box009
+    3300016: Box010
+    3300018: Box024
+    3300020: Box025
+    3300022: Box026
+    3300024: Box027
+    3300026: Box028
+    3300028: Box029
+    3300030: Box030
+    3300032: Box031
+    3300034: Box032
+    3300036: Box035
+    3300038: Box036
+    3300040: Cylinder001
+    3300042: Cylinder002
+    3300044: Cylinder003
+    3300046: Cylinder004
+    3300048: Cylinder005
+    3300050: Cylinder006
+    3300052: Cylinder007
+    3300054: Cylinder008
+    3300056: Cylinder009
+    3300058: Cylinder010
+    3300060: Cylinder011
+    3300062: Cylinder012
+    3300064: Cylinder013
+    3300066: Cylinder014
+    3300068: Cylinder015
+    3300070: Cylinder016
+    3300072: Cylinder017
+    3300074: Cylinder018
+    3300076: Cylinder019
+    3300078: Cylinder020
+    3300080: Cylinder021
+    3300082: Cylinder022
+    3300084: Cylinder023
+    3300086: Cylinder024
+    3300088: Cylinder025
+    3300090: Cylinder026
+    3300092: Cylinder031
+    3300094: Cylinder032
+    3300096: Cylinder033
+    3300098: Cylinder033 1
+    3300100: Cylinder034
+    3300102: Cylinder034 1
+    3300104: Cylinder035
+    3300106: Cylinder036
+    3300108: Cylinder037
+    3300110: Cylinder038
+    3300112: Cylinder039
+    3300114: Cylinder040
+    3300116: Cylinder040 1
+    3300118: Cylinder042
+    3300120: Cylinder043
+    3300122: Cylinder044
+    3300124: Cylinder045
+    3300126: Cylinder046
+    3300128: Cylinder047
+    3300130: Cylinder048
+    3300132: Cylinder049
+    3300134: Cylinder050
+    3300136: Cylinder051
+    3300138: Cylinder052
+    3300140: Cylinder053
+    3300142: Cylinder054
+    3300144: Cylinder055
+    3300146: Cylinder056
+    3300148: Cylinder057
+    3300150: Cylinder058
+    3300152: Cylinder059
+    3300154: Cylinder060
+    3300156: Cylinder061
+    3300158: Cylinder062
+    3300160: Cylinder063
+    3300162: Cylinder064
+    3300164: Cylinder065
+    3300166: Cylinder066
+    3300168: Cylinder067
+    3300170: Cylinder068
+    3300172: Cylinder069
+    3300174: Cylinder070
+    3300176: Cylinder071
+    3300178: Cylinder072
+    3300180: Cylinder073
+    3300182: Cylinder074
+    3300184: Cylinder075
+    3300186: Cylinder076
+    3300188: Cylinder077
+    3300190: Cylinder078
+    3300192: Cylinder079
+    3300194: Cylinder080
+    3300196: Cylinder080 1
+    3300198: Cylinder081
+    3300200: Cylinder081 1
+    3300202: Cylinder082
+    3300204: Cylinder082 1
+    3300206: Cylinder083
+    3300208: Cylinder083 1
+    3300210: Cylinder084
+    3300212: Cylinder084 1
+    3300214: Cylinder085
+    3300216: Cylinder085 1
+    3300218: Cylinder086
+    3300220: Cylinder087
+    3300222: Gengon026
+    3300224: Gengon028
+    3300226: Gengon039
+    3300228: Gengon040
+    3300230: Gengon041
+    3300232: Gengon042
+    3300234: Helix001
+    3300236: Helix002
+    3300238: Helix003
+    3300240: Line001
+    3300242: Line001 1
+    3300244: Line002
+    3300246: Line003
+    3300248: Line004
+    3300250: Line004 1
+    3300252: Line005
+    3300254: Line005 1
+    3300256: Line006
+    3300258: Line006 1
+    3300260: Line007
+    3300262: Line008
+    3300264: Line008 1
+    3300266: Line009
+    3300268: Line009 1
+    3300270: Line010
+    3300272: Line010 1
+    3300274: Line011
+    3300276: Line011 1
+    3300278: Line012
+    3300280: Line012 1
+    3300282: Line013
+    3300284: Line013 1
+    3300286: Line014
+    3300288: Line014 1
+    3300290: Line015
+    3300292: Line015 1
+    3300294: Line016
+    3300296: Line016 1
+    3300298: Line017
+    3300300: Line017 1
+    3300302: Line018
+    3300304: Line019
+    3300306: Line020
+    3300308: Line021
+    3300310: Line022
+    3300312: Line023
+    3300314: Line024
+    3300316: Line025
+    3300318: Line026
+    3300320: Line027
+    3300322: Line028
+    3300324: Line029
+    3300326: Line030
+    3300328: Line1459
+    3300330: Line1462
+    3300332: Line1463
+    3300334: Line1464
+    3300336: Line1484
+    3300338: Line1485
+    3300340: Line1492
+    3300342: Line1493
+    3300344: Line1498
+    3300346: Line1499
+    3300348: Line1500
+    3300350: Line1502
+    3300352: Line1503
+    3300354: Line1504
+    3300356: Line1505
+    3300358: Line1506
+    3300360: Line1507
+    3300362: Line1508
+    3300364: Line1509
+    3300366: Line1510
+    3300368: Line1513
+    3300370: Line1514
+    3300372: Line1515
+    3300374: Line1518
+    3300376: Line1519
+    3300378: Line1527
+    3300380: MIRROR
+    3300382: MIRROR002
+    3300384: Object001
+    3300386: Object006
+    3300388: Object007
+    3300390: Object008
+    3300392: Object009
+    3300394: Object010
+    3300396: Object023
+    3300398: Object024
+    3300400: Object025
+    3300402: Object026
+    3300404: Plane001
+    3300406: Plane005
+    3300408: Plane006
+    3300410: Plane010
+    3300412: Plane012
+    3300414: Plane013
+    3300416: Plane016
+    3300418: Plane017
+    3300420: Plane017 1
+    3300422: Plane018
+    3300424: Plane019
+    3300426: Plane020
+    3300428: Plane021
+    3300430: Plane023
+    3300432: Plane030
+    3300434: Plane058
+    3300436: Plane064
+    3300438: Plane079
+    3300440: Plane080
+    3300442: Plane081
+    3300444: Plane082
+    3300446: Plane083
+    3300448: Plane084
+    3300450: Plane085
+    3300452: Plane086
+    3300454: Plane087
+    3300456: Plane088
+    3300458: Plane089
+    3300460: Plane090
+    3300462: Plane091
+    3300464: Plane092
+    3300466: Plane093
+    3300468: Plane094
+    3300470: Plane095
+    3300472: Plane096
+    3300474: Plane097
+    3300476: Plane098
+    3300478: Plane099
+    3300480: Plane100
+    3300482: Plane101
+    3300484: Plane102
+    3300486: Plane103
+    3300488: Plane104
+    3300490: Plane105
+    3300492: Plane106
+    3300494: Plane107
+    3300496: Plane108
+    3300498: Plane109
+    3300500: Plane110
+    3300502: Plane111
+    3300504: Plane112
+    3300506: Plane113
+    3300508: Plane114
+    3300510: Plane115
+    3300512: Plane116
+    3300514: Plane117
+    3300516: Plane118
+    3300518: Plane119
+    3300520: Plane120
+    3300522: Plane121
+    3300524: Plane122
+    3300526: Plane123
+    3300528: Plane124
+    3300530: Plane125
+    3300532: Plane126
+    3300534: Plane127
+    3300536: Plane128
+    3300538: Plane129
+    3300540: Plane130
+    3300542: Plane131
+    3300544: Plane132
+    3300546: Plane133
+    3300548: Plane134
+    3300550: Plane135
+    3300552: Plane136
+    3300554: Plane137
+    3300556: Plane138
+    3300558: Plane139
+    3300560: Plane140
+    3300562: Plane141
+    3300564: Plane142
+    3300566: Plane143
+    3300568: Plane144
+    3300570: Plane145
+    3300572: Plane146
+    3300574: Plane147
+    3300576: Plane148
+    3300578: Plane149
+    3300580: Plane150
+    3300582: Plane151
+    3300584: Plane152
+    3300586: Plane153
+    3300588: Plane154
+    3300590: Plane155
+    3300592: Plane156
+    3300594: Plane157
+    3300596: Plane158
+    3300598: Plane159
+    3300600: Plane160
+    3300602: Plane161
+    3300604: Plane162
+    3300606: Plane163
+    3300608: Plane164
+    3300610: Plane165
+    3300612: Plane166
+    3300614: Plane167
+    3300616: Plane168
+    3300618: Plane169
+    3300620: Plane170
+    3300622: Plane171
+    3300624: Plane172
+    3300626: Plane173
+    3300628: Plane174
+    3300630: Plane175
+    3300632: Plane179
+    3300634: Plane184
+    3300636: Plane185
+    3300638: Plane186
+    3300640: Plane187
+    3300642: Plane188
+    3300644: Plane189
+    3300646: Plane190
+    3300648: Plane191
+    3300650: Plane192
+    3300652: Plane193
+    3300654: Plane194
+    3300656: Plane196
+    3300658: Plane219
+    3300660: Plane226
+    3300662: Plane227
+    3300664: Plane228
+    3300666: Rectangle001
+    3300668: Rectangle002
+    3300670: Rectangle004
+    3300672: Sphere001
+    3300674: Sphere002
+    3300676: Sphere005
+    3300678: Sphere006
+    3300680: Sphere007
+    3300682: Sphere008
+    3300684: Text005
+    3300686: Torus001
+    3300688: Torus002
+    3300690: Tube001
+    3300692: Tube002
+    3300694: Tube003
+    3300696: Tube004
+    3300698: Tube007
+    3300700: Tube008
+    3300702: Tube035
+    3300704: Tube037
+    3300706: Plane178
+    4300000: Plane001
+    4300002: Plane030
+    4300004: Box001
+    4300006: Plane023
+    4300008: Plane021
+    4300010: Line001
+    4300012: Box002
+    4300014: Box003
+    4300016: Box004
+    4300018: Plane010
+    4300020: Plane013
+    4300022: Plane016
+    4300024: Plane012
+    4300026: Plane017
+    4300028: Plane018
+    4300030: Plane020
+    4300032: Plane006
+    4300034: Plane019
+    4300036: Tube001
+    4300038: Cylinder004
+    4300040: Torus001
+    4300042: Cylinder003
+    4300044: Cylinder005
+    4300046: Plane005
+    4300048: Helix003
+    4300050: Box007
+    4300052: Box005
+    4300054: Box006
+    4300056: Line026
+    4300058: Tube002
+    4300060: Torus002
+    4300062: Plane122
+    4300064: Plane123
+    4300066: Plane121
+    4300068: Plane120
+    4300070: Cylinder042
+    4300072: Plane165
+    4300074: Line024
+    4300076: Plane166
+    4300078: Cylinder043
+    4300080: Plane168
+    4300082: Cylinder047
+    4300084: Cylinder051
+    4300086: Cylinder045
+    4300088: Cylinder044
+    4300090: Cylinder046
+    4300092: Line023
+    4300094: Line025
+    4300096: Object006
+    4300098: Cylinder040
+    4300100: Plane167
+    4300102: Cylinder053
+    4300104: Cylinder052
+    4300106: Cylinder064
+    4300108: Line029
+    4300110: Line030
+    4300112: Plane179
+    4300114: Line012
+    4300116: Line003
+    4300118: Cylinder002
+    4300120: Cylinder007
+    4300122: Cylinder008
+    4300124: Cylinder006
+    4300126: Cylinder015
+    4300128: Cylinder014
+    4300130: Line004
+    4300132: Line009
+    4300134: Line005
+    4300136: Cylinder013
+    4300138: Cylinder012
+    4300140: Line010
+    4300142: Line006
+    4300144: Line007
+    4300146: Line011
+    4300148: Cylinder011
+    4300150: Cylinder010
+    4300152: Cylinder009
+    4300154: Line008
+    4300156: Plane124
+    4300158: Plane125
+    4300160: Plane126
+    4300162: Plane127
+    4300164: Plane128
+    4300166: Plane129
+    4300168: Plane130
+    4300170: Plane131
+    4300172: Plane132
+    4300174: Plane133
+    4300176: Plane134
+    4300178: Plane135
+    4300180: Plane136
+    4300182: Plane137
+    4300184: Plane138
+    4300186: Plane139
+    4300188: Plane140
+    4300190: Plane141
+    4300192: Plane142
+    4300194: Plane143
+    4300196: Plane144
+    4300198: Plane145
+    4300200: Plane146
+    4300202: Plane147
+    4300204: Plane148
+    4300206: Plane149
+    4300208: Plane150
+    4300210: Plane151
+    4300212: Plane152
+    4300214: Plane153
+    4300216: Plane154
+    4300218: Plane155
+    4300220: Plane156
+    4300222: Plane157
+    4300224: Plane158
+    4300226: Plane159
+    4300228: Plane160
+    4300230: Plane161
+    4300232: Plane162
+    4300234: Plane163
+    4300236: Plane164
+    4300238: Helix002
+    4300240: Cylinder035
+    4300242: Cylinder036
+    4300244: Cylinder037
+    4300246: Cylinder038
+    4300248: Cylinder033
+    4300250: Helix001
+    4300252: Cylinder031
+    4300254: Cylinder034
+    4300256: Cylinder032
+    4300258: Line013
+    4300260: Line014
+    4300262: Cylinder016
+    4300264: Cylinder017
+    4300266: Cylinder018
+    4300268: Cylinder019
+    4300270: Cylinder020
+    4300272: Cylinder021
+    4300274: Line015
+    4300276: Line016
+    4300278: Line017
+    4300280: Cylinder022
+    4300282: Cylinder023
+    4300284: Line018
+    4300286: Line019
+    4300288: Line020
+    4300290: Line021
+    4300292: Cylinder024
+    4300294: Cylinder025
+    4300296: Cylinder026
+    4300298: Line022
+    4300300: Plane169
+    4300302: Cylinder048
+    4300304: Cylinder050
+    4300306: Plane170
+    4300308: Cylinder049
+    4300310: Plane171
+    4300312: Cylinder054
+    4300314: Cylinder055
+    4300316: Plane172
+    4300318: Cylinder056
+    4300320: Cylinder058
+    4300322: Cylinder060
+    4300324: Cylinder059
+    4300326: Cylinder057
+    4300328: Plane173
+    4300330: Cylinder061
+    4300332: Plane174
+    4300334: Cylinder062
+    4300336: Plane175
+    4300338: Cylinder063
+    4300340: Line028
+    4300342: Line027
+    4300344: Cylinder033
+    4300346: Line1459
+    4300348: Cylinder034
+    4300350: Tube037
+    4300352: Plane058
+    4300354: Tube035
+    4300356: Gengon026
+    4300358: Gengon028
+    4300360: Box030
+    4300362: Box031
+    4300364: Box032
+    4300366: Line1499
+    4300368: Gengon042
+    4300370: Cylinder039
+    4300372: Cylinder040
+    4300374: Box010
+    4300376: Cylinder001
+    4300378: Line002
+    4300380: Cylinder071
+    4300382: Line1510
+    4300384: Plane079
+    4300386: Plane102
+    4300388: Plane087
+    4300390: Plane107
+    4300392: Plane090
+    4300394: Plane089
+    4300396: Plane096
+    4300398: Plane099
+    4300400: Plane100
+    4300402: Plane104
+    4300404: Plane081
+    4300406: Plane085
+    4300408: Plane105
+    4300410: Plane101
+    4300412: Plane095
+    4300414: Plane108
+    4300416: Plane084
+    4300418: Plane092
+    4300420: Plane082
+    4300422: Plane111
+    4300424: Plane093
+    4300426: Plane106
+    4300428: Plane116
+    4300430: Plane117
+    4300432: Plane088
+    4300434: Plane109
+    4300436: Plane115
+    4300438: Plane098
+    4300440: Plane114
+    4300442: Plane097
+    4300444: Plane110
+    4300446: Plane112
+    4300448: Plane094
+    4300450: Plane113
+    4300452: Plane118
+    4300454: Plane083
+    4300456: Plane103
+    4300458: Plane086
+    4300460: Plane091
+    4300462: Plane080
+    4300464: Plane119
+    4300466: Cylinder073
+    4300468: Cylinder074
+    4300470: Line1513
+    4300472: Object009
+    4300474: Object010
+    4300476: Plane184
+    4300478: Plane185
+    4300480: Cylinder075
+    4300482: Plane186
+    4300484: Cylinder076
+    4300486: Plane187
+    4300488: Cylinder077
+    4300490: Cylinder078
+    4300492: Cylinder079
+    4300494: Box035
+    4300496: Plane188
+    4300498: Line1514
+    4300500: Line1515
+    4300502: Cylinder080
+    4300504: Cylinder081
+    4300506: Plane189
+    4300508: Cylinder082
+    4300510: Plane190
+    4300512: Cylinder083
+    4300514: Plane191
+    4300516: Cylinder084
+    4300518: Plane192
+    4300520: Cylinder085
+    4300522: Box036
+    4300524: Sphere007
+    4300526: Sphere008
+    4300528: Plane193
+    4300530: Cylinder086
+    4300532: Plane194
+    4300534: Cylinder087
+    4300536: Line006
+    4300538: Plane017
+    4300540: Line1462
+    4300542: Line005
+    4300544: Line001
+    4300546: Line004
+    4300548: Line011
+    4300550: Line013
+    4300552: Line010
+    4300554: Line012
+    4300556: Object001
+    4300558: Line015
+    4300560: Line017
+    4300562: Line009
+    4300564: Line014
+    4300566: Line008
+    4300568: Line016
+    4300570: Cylinder084
+    4300572: Gengon041
+    4300574: Cylinder085
+    4300576: Gengon040
+    4300578: Cylinder082
+    4300580: Cylinder083
+    4300582: Line1493
+    4300584: Box026
+    4300586: Box027
+    4300588: Box028
+    4300590: Box029
+    4300592: Line1498
+    4300594: Object024
+    4300596: Object023
+    4300598: Gengon039
+    4300600: Cylinder080
+    4300602: Cylinder081
+    4300604: Box025
+    4300606: Box024
+    4300608: Box009
+    4300610: Line1464
+    4300612: Line1463
+    4300614: Line1492
+    4300616: Line1504
+    4300618: Line1503
+    4300620: Line1500
+    4300622: Line1506
+    4300624: Line1507
+    4300626: Line1508
+    4300628: Line1505
+    4300630: MIRROR002
+    4300632: MIRROR
+    4300634: Line1502
+    4300636: Text005
+    4300638: Plane064
+    4300640: Line1485
+    4300642: Line1484
+    4300644: Plane196
+    4300646: Line1519
+    4300648: Rectangle004
+    4300650: Line1518
+    4300652: Rectangle001
+    4300654: Rectangle002
+    4300656: Plane219
+    4300658: Tube003
+    4300660: Sphere001
+    4300662: Tube004
+    4300664: Sphere002
+    4300666: Sphere005
+    4300668: Tube007
+    4300670: Sphere006
+    4300672: Tube008
+    4300674: Plane226
+    4300676: Object007
+    4300678: Object008
+    4300680: Line1527
+    4300682: Line1509
+    4300684: Cylinder067
+    4300686: Cylinder065
+    4300688: Cylinder066
+    4300690: Cylinder068
+    4300692: Cylinder069
+    4300694: Cylinder070
+    4300696: Cylinder072
+    4300698: Plane227
+    4300700: Object025
+    4300702: Plane228
+    4300704: Object026
+    4300706: Plane178
+    7400000: Take 001
+    9500000: //RootNode
+    2186277476908879412: ImportLogs
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.0254
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

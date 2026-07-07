@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Praise
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 2
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 7b20362063403464ea968aa66313feb5, type: 3}
+    - {fileID: 2800000, guid: b3b84608765e94807bb3ed57d1d45525, type: 3}
+    - {fileID: 2800000, guid: 830776aa2d14e4e10980a5ea03cdea26, type: 3}
+    - {fileID: 2800000, guid: e51c9b6bbd59c4bd9bbc0034f4afdfbd, type: 3}
+    - {fileID: 2800000, guid: 9ce99c6d933684d5a97ddc8b9af8a620, type: 3}
+    - {fileID: 2800000, guid: eb03fe07b52514ec585c762df0a1da9f, type: 3}
+    - {fileID: 2800000, guid: 74912c7c865e64055adc2e7f29163c36, type: 3}
+    - {fileID: 2800000, guid: 244d0badf8f7142ab9fcfd2ab06e851d, type: 3}
+    - {fileID: 2800000, guid: fb8adc2849abe4d45ac1a28c6897bace, type: 3}
+    - {fileID: 2800000, guid: 4d2d14436482547bc9d65127c42935ba, type: 3}
+    - {fileID: 2800000, guid: 632e33570133a4b518fd11597a9b6e95, type: 3}
+    totalSpriteSurfaceArea: 180878
+    bindAsDefault: 1
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 7b20362063403464ea968aa66313feb5, type: 3}
+  - {fileID: 21300000, guid: 4d2d14436482547bc9d65127c42935ba, type: 3}
+  - {fileID: 21300000, guid: eb03fe07b52514ec585c762df0a1da9f, type: 3}
+  - {fileID: 21300000, guid: 632e33570133a4b518fd11597a9b6e95, type: 3}
+  - {fileID: 21300000, guid: b3b84608765e94807bb3ed57d1d45525, type: 3}
+  - {fileID: 21300000, guid: fb8adc2849abe4d45ac1a28c6897bace, type: 3}
+  - {fileID: 21300000, guid: 830776aa2d14e4e10980a5ea03cdea26, type: 3}
+  - {fileID: 21300000, guid: e51c9b6bbd59c4bd9bbc0034f4afdfbd, type: 3}
+  - {fileID: 21300000, guid: 74912c7c865e64055adc2e7f29163c36, type: 3}
+  - {fileID: 21300000, guid: 9ce99c6d933684d5a97ddc8b9af8a620, type: 3}
+  - {fileID: 21300000, guid: 244d0badf8f7142ab9fcfd2ab06e851d, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Ipraise+_0006s_0000_Ground-Clearance-
+  - Ipraise+_0006s_0009_Motor-1
+  - Ipraise+_0006s_0005_Charging-Time
+  - Ipraise+_0006s_0010_Battery
+  - Ipraise+_0006s_0001_Boot-Space-
+  - Ipraise+_0006s_0008_Suspension-
+  - Ipraise+_0006s_0002_Range
+  - Ipraise+_0006s_0003_Tyre
+  - Ipraise+_0006s_0006_Dimensions-
+  - Ipraise+_0006s_0004_Brake-System
+  - Ipraise+_0006s_0007_Speed-
+  m_Tag: Praise
+  m_IsVariant: 0

@@ -1,0 +1,4360 @@
+fileFormatVersion: 2
+guid: fa522fc6b228c4b519fe56356f7f5867
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: back
+    100002: Box004
+    100004: Box005
+    100006: Box005 1
+    100008: Box007
+    100010: Box010
+    100012: Box011
+    100014: Box012
+    100016: Box013
+    100018: Box014
+    100020: Box015
+    100022: Box016
+    100024: Box017
+    100026: Box018
+    100028: Box019
+    100030: Box020
+    100032: Box021
+    100034: Box022
+    100036: Box023
+    100038: Box024
+    100040: Box025
+    100042: Box026
+    100044: Box027
+    100046: Box028
+    100048: Box029
+    100050: Box030
+    100052: Box031
+    100054: Box032
+    100056: Box033
+    100058: Box034
+    100060: Box035
+    100062: Box036
+    100064: Box037
+    100066: Cylinder001
+    100068: Cylinder002
+    100070: Cylinder003
+    100072: Cylinder004
+    100074: Cylinder005
+    100076: Cylinder006
+    100078: Cylinder006 1
+    100080: Cylinder007
+    100082: Cylinder007 1
+    100084: Cylinder008
+    100086: Cylinder008 1
+    100088: Cylinder009
+    100090: Cylinder009 1
+    100092: Cylinder010
+    100094: Cylinder010 1
+    100096: Cylinder011
+    100098: Cylinder011 1
+    100100: Cylinder012
+    100102: Cylinder012 1
+    100104: Cylinder013
+    100106: Cylinder014
+    100108: Cylinder014 1
+    100110: Cylinder015
+    100112: Cylinder016
+    100114: Cylinder017
+    100116: Cylinder018
+    100118: Cylinder019
+    100120: Cylinder020
+    100122: Cylinder021
+    100124: Cylinder022
+    100126: Cylinder023
+    100128: Cylinder023 1
+    100130: Cylinder024
+    100132: Cylinder024 1
+    100134: Cylinder025
+    100136: Cylinder025 1
+    100138: Cylinder026
+    100140: Cylinder026 1
+    100142: Cylinder027
+    100144: Cylinder028
+    100146: Cylinder029
+    100148: Cylinder030
+    100150: Cylinder031
+    100152: Cylinder032
+    100154: Cylinder033
+    100156: Cylinder033 1
+    100158: Cylinder034
+    100160: Cylinder034 1
+    100162: Cylinder039
+    100164: Cylinder040
+    100166: Cylinder046
+    100168: Cylinder047
+    100170: Cylinder049
+    100172: Cylinder050
+    100174: Cylinder051
+    100176: Cylinder052
+    100178: Cylinder053
+    100180: Cylinder055
+    100182: Cylinder056
+    100184: Cylinder057
+    100186: Cylinder057 1
+    100188: Cylinder058
+    100190: Cylinder058 1
+    100192: Cylinder059
+    100194: Cylinder059 1
+    100196: Cylinder060
+    100198: Cylinder060 1
+    100200: Cylinder082
+    100202: Cylinder094
+    100204: Cylinder095
+    100206: Cylinder096
+    100208: Cylinder097
+    100210: Cylinder098
+    100212: Cylinder099
+    100214: Cylinder100
+    100216: Cylinder101
+    100218: Cylinder106
+    100220: Cylinder107
+    100222: Cylinder108
+    100224: Cylinder109
+    100226: Cylinder110
+    100228: Cylinder111
+    100230: Cylinder112
+    100232: Cylinder113
+    100234: Cylinder114
+    100236: Cylinder115
+    100238: Cylinder116
+    100240: Cylinder117
+    100242: Cylinder125
+    100244: Cylinder126
+    100246: Cylinder127
+    100248: Cylinder128
+    100250: environmentFog002
+    100252: environmentFog002 1
+    100254: environmentFog002 10
+    100256: environmentFog002 11
+    100258: environmentFog002 12
+    100260: environmentFog002 13
+    100262: environmentFog002 14
+    100264: environmentFog002 15
+    100266: environmentFog002 16
+    100268: environmentFog002 17
+    100270: environmentFog002 18
+    100272: environmentFog002 19
+    100274: environmentFog002 2
+    100276: environmentFog002 20
+    100278: environmentFog002 21
+    100280: environmentFog002 22
+    100282: environmentFog002 23
+    100284: environmentFog002 3
+    100286: environmentFog002 4
+    100288: environmentFog002 5
+    100290: environmentFog002 6
+    100292: environmentFog002 7
+    100294: environmentFog002 8
+    100296: environmentFog002 9
+    100298: environmentFog003
+    100300: environmentFog003 1
+    100302: environmentFog003 2
+    100304: environmentFog004
+    100306: environmentFog004 1
+    100308: environmentFog004 2
+    100310: environmentFog005
+    100312: environmentFog006
+    100314: environmentFog007
+    100316: environmentFog008
+    100318: environmentFog009
+    100320: environmentFog010
+    100322: environmentFog011
+    100324: environmentFog012
+    100326: environmentFog013
+    100328: environmentFog014
+    100330: environmentFog1
+    100332: environmentFog1 1
+    100334: environmentFog1 2
+    100336: environmentFog1 3
+    100338: environmentFog1 4
+    100340: environmentFog1 5
+    100342: environmentFog1 6
+    100344: environmentFog1 7
+    100346: FRONT
+    100348: Gengon001
+    100350: Gengon002
+    100352: Gengon003
+    100354: Gengon004
+    100356: Gengon005
+    100358: Gengon006
+    100360: Gengon007
+    100362: Gengon008
+    100364: Gengon026
+    100366: Gengon028
+    100368: Gengon029
+    100370: Gengon030
+    100372: Gengon031
+    100374: Gengon040
+    100376: Gengon041
+    100378: Gengon042
+    100380: Gengon043
+    100382: Gengon044
+    100384: Gengon045
+    100386: Gengon046
+    100388: Gengon047
+    100390: Gengon048
+    100392: Gengon049
+    100394: Gengon050
+    100396: Group001
+    100398: Group002
+    100400: Group004
+    100402: Group007
+    100404: Group011
+    100406: Group033
+    100408: Group034
+    100410: Group035
+    100412: Group036
+    100414: Group037
+    100416: Group038
+    100418: Group039
+    100420: Group040
+    100422: Group041
+    100424: Group042
+    100426: Group043
+    100428: Group044
+    100430: Group045
+    100432: Group046
+    100434: Group047
+    100436: Group048
+    100438: Group049
+    100440: Group052
+    100442: Group053
+    100444: Group054
+    100446: Group055
+    100448: Group056
+    100450: Helix001
+    100452: Helix002
+    100454: Helix003
+    100456: LIGHT
+    100458: LIGHT001
+    100460: Line003
+    100462: Line004
+    100464: Line005
+    100466: Line006
+    100468: Line007
+    100470: Line008
+    100472: Line009
+    100474: Line010
+    100476: Line011
+    100478: Line012
+    100480: Line013
+    100482: Line014
+    100484: Line015
+    100486: Line016
+    100488: Line017
+    100490: Line018
+    100492: Line019
+    100494: Line020
+    100496: Line021
+    100498: Line022
+    100500: Line024
+    100502: Line026
+    100504: Line027
+    100506: Line028
+    100508: Line1069
+    100510: Line1070
+    100512: Line1071
+    100514: Line1072
+    100516: Line1073
+    100518: Line1074
+    100520: Line1075
+    100522: Line1076
+    100524: Line1077
+    100526: Line1078
+    100528: Line1079
+    100530: Line1080
+    100532: Line1081
+    100534: Line1082
+    100536: Line1083
+    100538: Line1084
+    100540: Line1085
+    100542: Line1086
+    100544: Line1087
+    100546: Line1088
+    100548: Line1089
+    100550: Line1090
+    100552: Line1091
+    100554: Line1092
+    100556: Line1093
+    100558: Line1094
+    100560: Line1095
+    100562: Line1096
+    100564: Line1097
+    100566: Line1098
+    100568: Line1099
+    100570: Line1100
+    100572: Line1101
+    100574: Line1102
+    100576: Line1103
+    100578: Line1104
+    100580: Line1105
+    100582: Line1106
+    100584: Line1107
+    100586: Line1108
+    100588: Line1109
+    100590: Line1110
+    100592: Line1111
+    100594: Line1112
+    100596: Line1113
+    100598: Line1114
+    100600: Line1115
+    100602: Line1116
+    100604: Line1117
+    100606: Line1118
+    100608: Line1119
+    100610: Line1120
+    100612: Line1121
+    100614: Line1122
+    100616: Line1123
+    100618: Line1124
+    100620: Line1125
+    100622: Line1126
+    100624: Line1127
+    100626: Line1128
+    100628: Line1129
+    100630: Line1130
+    100632: Line1131
+    100634: Line1132
+    100636: Line1133
+    100638: Line1134
+    100640: Line1135
+    100642: Line1136
+    100644: Line1137
+    100646: Line1138
+    100648: Line1139
+    100650: Line1140
+    100652: Line1141
+    100654: Line1142
+    100656: Line1143
+    100658: Line1144
+    100660: Line1145
+    100662: Line1146
+    100664: Line1147
+    100666: Line1148
+    100668: Line1149
+    100670: Line1150
+    100672: Line1151
+    100674: Line1152
+    100676: Line1153
+    100678: Line1154
+    100680: Line1155
+    100682: Line1156
+    100684: Line1157
+    100686: Line1158
+    100688: Line1159
+    100690: Line1160
+    100692: Line1161
+    100694: Line1162
+    100696: Line1163
+    100698: Line1164
+    100700: Line1165
+    100702: Line1166
+    100704: Line1167
+    100706: Line1168
+    100708: Line1169
+    100710: Line1170
+    100712: Line1171
+    100714: Line1172
+    100716: Line1173
+    100718: Line1174
+    100720: Line1175
+    100722: Line1176
+    100724: Line1177
+    100726: Line1178
+    100728: Line1179
+    100730: Line1180
+    100732: Line1181
+    100734: Line1182
+    100736: Line1183
+    100738: Line1184
+    100740: Line1185
+    100742: Line1186
+    100744: Line1187
+    100746: Line1188
+    100748: Line1189
+    100750: Line1190
+    100752: Line1191
+    100754: Line1192
+    100756: Line1193
+    100758: Line1194
+    100760: Line1195
+    100762: Line1196
+    100764: Line1197
+    100766: Line1198
+    100768: Line1199
+    100770: Line1200
+    100772: Line1201
+    100774: Line1202
+    100776: Line1203
+    100778: Line1204
+    100780: Line1205
+    100782: Line1206
+    100784: Line1207
+    100786: Line1208
+    100788: Line1209
+    100790: Line1210
+    100792: Line1211
+    100794: Line1212
+    100796: Line1213
+    100798: Line1214
+    100800: Line1215
+    100802: Line1216
+    100804: Line1217
+    100806: Line1218
+    100808: Line1219
+    100810: Line1220
+    100812: Line1221
+    100814: Line1222
+    100816: Line1223
+    100818: Line1224
+    100820: Line1225
+    100822: Line1226
+    100824: Line1227
+    100826: Line1228
+    100828: Line1229
+    100830: Line1230
+    100832: Line1231
+    100834: Line1232
+    100836: Line1233
+    100838: Line1234
+    100840: Line1235
+    100842: Line1236
+    100844: Line1237
+    100846: Line1238
+    100848: Line1239
+    100850: Line1240
+    100852: Line1241
+    100854: Line1242
+    100856: Line1243
+    100858: Line1244
+    100860: Line1245
+    100862: Line1246
+    100864: Line1247
+    100866: Line1248
+    100868: Line1249
+    100870: Line1250
+    100872: Line1251
+    100874: Line1252
+    100876: Line1253
+    100878: Line1254
+    100880: Line1255
+    100882: Line1256
+    100884: Line1257
+    100886: Line1258
+    100888: Line1259
+    100890: Line1260
+    100892: Line1261
+    100894: Line1262
+    100896: Line1263
+    100898: Line1264
+    100900: Line1265
+    100902: Line1266
+    100904: Line1267
+    100906: Line1268
+    100908: Line1269
+    100910: Line1270
+    100912: Line1271
+    100914: Line1272
+    100916: Line1273
+    100918: Line1274
+    100920: Line1275
+    100922: Line1276
+    100924: Line1277
+    100926: Line1278
+    100928: Line1279
+    100930: Line1280
+    100932: Line1281
+    100934: Line1282
+    100936: Line1283
+    100938: Line1284
+    100940: Line1285
+    100942: Line1286
+    100944: Line1287
+    100946: Line1288
+    100948: Line1289
+    100950: Line1290
+    100952: Line1291
+    100954: Line1292
+    100956: Line1293
+    100958: Line1294
+    100960: Line1295
+    100962: Line1296
+    100964: Line1297
+    100966: Line1298
+    100968: Line1299
+    100970: Line1300
+    100972: Line1301
+    100974: Line1302
+    100976: Line1303
+    100978: Line1304
+    100980: Line1305
+    100982: Line1306
+    100984: Line1307
+    100986: Line1308
+    100988: Line1309
+    100990: Line1310
+    100992: Line1311
+    100994: Line1312
+    100996: Line1313
+    100998: Line1314
+    101000: Line1315
+    101002: Line1316
+    101004: Line1317
+    101006: Line1318
+    101008: Line1319
+    101010: Line1320
+    101012: Line1321
+    101014: Line1322
+    101016: Line1323
+    101018: Line1324
+    101020: Line1325
+    101022: Line1326
+    101024: Line1327
+    101026: Line1328
+    101028: Line1329
+    101030: Line1330
+    101032: Line1331
+    101034: Line1332
+    101036: Line1333
+    101038: Line1334
+    101040: Line1335
+    101042: Line1336
+    101044: Line1337
+    101046: Line1338
+    101048: Line1339
+    101050: Line1340
+    101052: Line1341
+    101054: Line1342
+    101056: Line1343
+    101058: Line1344
+    101060: Line1345
+    101062: Line1346
+    101064: Line1347
+    101066: Line1348
+    101068: Line1349
+    101070: Line1350
+    101072: Line1351
+    101074: Line1352
+    101076: Line1353
+    101078: Line1354
+    101080: Line1355
+    101082: Line1356
+    101084: Line1357
+    101086: Line1358
+    101088: Line1359
+    101090: Line1360
+    101092: Line1361
+    101094: Line1362
+    101096: Line1363
+    101098: Line1364
+    101100: Line1365
+    101102: Line1366
+    101104: Line1367
+    101106: Line1368
+    101108: Line1369
+    101110: Line1370
+    101112: Line1371
+    101114: Line1372
+    101116: Line1373
+    101118: Line1374
+    101120: Line1375
+    101122: Line1376
+    101124: Line1377
+    101126: Line1378
+    101128: Line1379
+    101130: Line1380
+    101132: Line1381
+    101134: Line1382
+    101136: Line1383
+    101138: Line1384
+    101140: Line1385
+    101142: Line1386
+    101144: Line1387
+    101146: Line1388
+    101148: Line1389
+    101150: Line1390
+    101152: Line1391
+    101154: Line1392
+    101156: Line1393
+    101158: Line1394
+    101160: Line1395
+    101162: Line1396
+    101164: Line1397
+    101166: Line1398
+    101168: Line1399
+    101170: Line1400
+    101172: Line1401
+    101174: Line1402
+    101176: Line1403
+    101178: Line1404
+    101180: Line1405
+    101182: Line1406
+    101184: Line1407
+    101186: Line1408
+    101188: Line1409
+    101190: Line1410
+    101192: Line1411
+    101194: Line1412
+    101196: Line1413
+    101198: Line1414
+    101200: Line1415
+    101202: Line1416
+    101204: Line1417
+    101206: Line1418
+    101208: Line1419
+    101210: Line1420
+    101212: Line1421
+    101214: Line1422
+    101216: Line1423
+    101218: Line1424
+    101220: Line1425
+    101222: Line1426
+    101224: Line1427
+    101226: Line1428
+    101228: Line1429
+    101230: Line1430
+    101232: Line1431
+    101234: Line1432
+    101236: Line1433
+    101238: Line1434
+    101240: Line1435
+    101242: Line1436
+    101244: Line1437
+    101246: Line1438
+    101248: Line1439
+    101250: Line1440
+    101252: Line1441
+    101254: Line1442
+    101256: Line1443
+    101258: Line1444
+    101260: Line1445
+    101262: Line1446
+    101264: Line1447
+    101266: Line1448
+    101268: Line1449
+    101270: Line1450
+    101272: Line1451
+    101274: Line1452
+    101276: Line1459
+    101278: Line1473
+    101280: Line1474
+    101282: Line1475
+    101284: Line1476
+    101286: Line1484
+    101288: Line1485
+    101290: Line1507
+    101292: Line1508
+    101294: Line1509
+    101296: Line1510
+    101298: Line1511
+    101300: Line1512
+    101302: //RootNode
+    101304: Object001
+    101306: Object002
+    101308: Object003
+    101310: Object004
+    101312: Object005
+    101314: Object006
+    101316: Object006 1
+    101318: Object007
+    101320: Object008
+    101322: Object009
+    101324: Object010
+    101326: Object011
+    101328: Object012
+    101330: Object013
+    101332: Object015
+    101334: Object016
+    101336: Object019
+    101338: Object020
+    101340: Object021
+    101342: Object022
+    101344: Object023
+    101346: Object024
+    101348: Object025
+    101350: Object026
+    101352: Object027
+    101354: place3dTexture003
+    101356: place3dTexture003 1
+    101358: place3dTexture003 10
+    101360: place3dTexture003 11
+    101362: place3dTexture003 12
+    101364: place3dTexture003 13
+    101366: place3dTexture003 14
+    101368: place3dTexture003 15
+    101370: place3dTexture003 16
+    101372: place3dTexture003 17
+    101374: place3dTexture003 18
+    101376: place3dTexture003 19
+    101378: place3dTexture003 2
+    101380: place3dTexture003 20
+    101382: place3dTexture003 21
+    101384: place3dTexture003 22
+    101386: place3dTexture003 23
+    101388: place3dTexture003 3
+    101390: place3dTexture003 4
+    101392: place3dTexture003 5
+    101394: place3dTexture003 6
+    101396: place3dTexture003 7
+    101398: place3dTexture003 8
+    101400: place3dTexture003 9
+    101402: place3dTexture004
+    101404: place3dTexture004 1
+    101406: place3dTexture004 10
+    101408: place3dTexture004 11
+    101410: place3dTexture004 12
+    101412: place3dTexture004 13
+    101414: place3dTexture004 14
+    101416: place3dTexture004 15
+    101418: place3dTexture004 16
+    101420: place3dTexture004 17
+    101422: place3dTexture004 18
+    101424: place3dTexture004 19
+    101426: place3dTexture004 2
+    101428: place3dTexture004 20
+    101430: place3dTexture004 21
+    101432: place3dTexture004 22
+    101434: place3dTexture004 23
+    101436: place3dTexture004 3
+    101438: place3dTexture004 4
+    101440: place3dTexture004 5
+    101442: place3dTexture004 6
+    101444: place3dTexture004 7
+    101446: place3dTexture004 8
+    101448: place3dTexture004 9
+    101450: place3dTexture005
+    101452: place3dTexture005 1
+    101454: place3dTexture005 2
+    101456: place3dTexture006
+    101458: place3dTexture006 1
+    101460: place3dTexture006 2
+    101462: place3dTexture007
+    101464: place3dTexture007 1
+    101466: place3dTexture007 2
+    101468: place3dTexture008
+    101470: place3dTexture008 1
+    101472: place3dTexture008 2
+    101474: place3dTexture009
+    101476: place3dTexture010
+    101478: place3dTexture011
+    101480: place3dTexture012
+    101482: place3dTexture013
+    101484: place3dTexture014
+    101486: place3dTexture015
+    101488: place3dTexture016
+    101490: place3dTexture017
+    101492: place3dTexture018
+    101494: place3dTexture019
+    101496: place3dTexture020
+    101498: place3dTexture021
+    101500: place3dTexture022
+    101502: place3dTexture023
+    101504: place3dTexture024
+    101506: place3dTexture025
+    101508: place3dTexture026
+    101510: place3dTexture027
+    101512: place3dTexture028
+    101514: place3dTexture1
+    101516: place3dTexture1 1
+    101518: place3dTexture1 2
+    101520: place3dTexture1 3
+    101522: place3dTexture1 4
+    101524: place3dTexture1 5
+    101526: place3dTexture1 6
+    101528: place3dTexture1 7
+    101530: place3dTexture2
+    101532: place3dTexture2 1
+    101534: place3dTexture2 2
+    101536: place3dTexture2 3
+    101538: place3dTexture2 4
+    101540: place3dTexture2 5
+    101542: place3dTexture2 6
+    101544: place3dTexture2 7
+    101546: Plane002
+    101548: Plane004
+    101550: Plane005
+    101552: Plane006
+    101554: Plane007
+    101556: Plane008
+    101558: Plane009
+    101560: Plane010
+    101562: Plane011
+    101564: Plane012
+    101566: Plane013
+    101568: Plane014
+    101570: Plane015
+    101572: Plane016
+    101574: Plane017
+    101576: Plane018
+    101578: Plane047
+    101580: Plane055
+    101582: Plane056
+    101584: Plane057
+    101586: Plane058
+    101588: Plane064
+    101590: Plane065
+    101592: Plane066
+    101594: Plane067
+    101596: Plane068
+    101598: Plane069
+    101600: Plane070
+    101602: Plane071
+    101604: Plane072
+    101606: Plane079
+    101608: Plane080
+    101610: Plane081
+    101612: Plane082
+    101614: Plane083
+    101616: Plane084
+    101618: Plane085
+    101620: Plane086
+    101622: Plane087
+    101624: Plane088
+    101626: Plane089
+    101628: Plane090
+    101630: Plane091
+    101632: Plane092
+    101634: Plane093
+    101636: Plane094
+    101638: Plane095
+    101640: Plane096
+    101642: Plane097
+    101644: Plane098
+    101646: Plane099
+    101648: Plane100
+    101650: Plane101
+    101652: Plane102
+    101654: Plane103
+    101656: Plane104
+    101658: Plane105
+    101660: Plane106
+    101662: Plane107
+    101664: Plane108
+    101666: Plane109
+    101668: Plane110
+    101670: Plane111
+    101672: Plane112
+    101674: Plane113
+    101676: Plane114
+    101678: Plane115
+    101680: Plane116
+    101682: Plane117
+    101684: Plane118
+    101686: Plane119
+    101688: Plane120
+    101690: Plane121
+    101692: Plane122
+    101694: Plane123
+    101696: RIM
+    101698: RIM001
+    101700: Sphere001
+    101702: stanmd
+    101704: Text005
+    101706: Torus001
+    101708: Torus004
+    101710: Torus005
+    101712: Torus006
+    101714: Tube001
+    101716: Tube005
+    101718: Tube006
+    101720: Tube007
+    101722: Tube008
+    101724: Tube009
+    101726: Tube010
+    101728: Tube011
+    101730: Tube012
+    101732: Tube013
+    101734: Tube014
+    101736: Tube015
+    101738: Tube016
+    101740: Tube017
+    101742: Tube035
+    101744: Tube037
+    101746: Tube038
+    101748: "\xA1\xA1\xD7\xFD\xD7\xFB"
+    101750: "\xA1\xA1\xD7\xFD\xD7\xFB001"
+    101752: "\xA1\xA1\xD7\xFD\xD7\xFB001 1"
+    101754: "\xA1\xA1\xD7\xFD\xD7\xFB001 10"
+    101756: "\xA1\xA1\xD7\xFD\xD7\xFB001 11"
+    101758: "\xA1\xA1\xD7\xFD\xD7\xFB001 12"
+    101760: "\xA1\xA1\xD7\xFD\xD7\xFB001 13"
+    101762: "\xA1\xA1\xD7\xFD\xD7\xFB001 14"
+    101764: "\xA1\xA1\xD7\xFD\xD7\xFB001 15"
+    101766: "\xA1\xA1\xD7\xFD\xD7\xFB001 16"
+    101768: "\xA1\xA1\xD7\xFD\xD7\xFB001 17"
+    101770: "\xA1\xA1\xD7\xFD\xD7\xFB001 18"
+    101772: "\xA1\xA1\xD7\xFD\xD7\xFB001 19"
+    101774: "\xA1\xA1\xD7\xFD\xD7\xFB001 2"
+    101776: "\xA1\xA1\xD7\xFD\xD7\xFB001 20"
+    101778: "\xA1\xA1\xD7\xFD\xD7\xFB001 21"
+    101780: "\xA1\xA1\xD7\xFD\xD7\xFB001 22"
+    101782: "\xA1\xA1\xD7\xFD\xD7\xFB001 23"
+    101784: "\xA1\xA1\xD7\xFD\xD7\xFB001 24"
+    101786: "\xA1\xA1\xD7\xFD\xD7\xFB001 25"
+    101788: "\xA1\xA1\xD7\xFD\xD7\xFB001 26"
+    101790: "\xA1\xA1\xD7\xFD\xD7\xFB001 27"
+    101792: "\xA1\xA1\xD7\xFD\xD7\xFB001 28"
+    101794: "\xA1\xA1\xD7\xFD\xD7\xFB001 29"
+    101796: "\xA1\xA1\xD7\xFD\xD7\xFB001 3"
+    101798: "\xA1\xA1\xD7\xFD\xD7\xFB001 30"
+    101800: "\xA1\xA1\xD7\xFD\xD7\xFB001 31"
+    101802: "\xA1\xA1\xD7\xFD\xD7\xFB001 32"
+    101804: "\xA1\xA1\xD7\xFD\xD7\xFB001 33"
+    101806: "\xA1\xA1\xD7\xFD\xD7\xFB001 34"
+    101808: "\xA1\xA1\xD7\xFD\xD7\xFB001 35"
+    101810: "\xA1\xA1\xD7\xFD\xD7\xFB001 36"
+    101812: "\xA1\xA1\xD7\xFD\xD7\xFB001 37"
+    101814: "\xA1\xA1\xD7\xFD\xD7\xFB001 38"
+    101816: "\xA1\xA1\xD7\xFD\xD7\xFB001 39"
+    101818: "\xA1\xA1\xD7\xFD\xD7\xFB001 4"
+    101820: "\xA1\xA1\xD7\xFD\xD7\xFB001 40"
+    101822: "\xA1\xA1\xD7\xFD\xD7\xFB001 41"
+    101824: "\xA1\xA1\xD7\xFD\xD7\xFB001 42"
+    101826: "\xA1\xA1\xD7\xFD\xD7\xFB001 43"
+    101828: "\xA1\xA1\xD7\xFD\xD7\xFB001 44"
+    101830: "\xA1\xA1\xD7\xFD\xD7\xFB001 45"
+    101832: "\xA1\xA1\xD7\xFD\xD7\xFB001 46"
+    101834: "\xA1\xA1\xD7\xFD\xD7\xFB001 47"
+    101836: "\xA1\xA1\xD7\xFD\xD7\xFB001 48"
+    101838: "\xA1\xA1\xD7\xFD\xD7\xFB001 49"
+    101840: "\xA1\xA1\xD7\xFD\xD7\xFB001 5"
+    101842: "\xA1\xA1\xD7\xFD\xD7\xFB001 50"
+    101844: "\xA1\xA1\xD7\xFD\xD7\xFB001 51"
+    101846: "\xA1\xA1\xD7\xFD\xD7\xFB001 52"
+    101848: "\xA1\xA1\xD7\xFD\xD7\xFB001 53"
+    101850: "\xA1\xA1\xD7\xFD\xD7\xFB001 54"
+    101852: "\xA1\xA1\xD7\xFD\xD7\xFB001 55"
+    101854: "\xA1\xA1\xD7\xFD\xD7\xFB001 6"
+    101856: "\xA1\xA1\xD7\xFD\xD7\xFB001 7"
+    101858: "\xA1\xA1\xD7\xFD\xD7\xFB001 8"
+    101860: "\xA1\xA1\xD7\xFD\xD7\xFB001 9"
+    101862: "\xA1\xA1\xD7\xFD\xD7\xFB002"
+    101864: "\xA1\xA1\xD7\xFD\xD7\xFB002 1"
+    101866: "\xA1\xA1\xD7\xFD\xD7\xFB002 2"
+    101868: "\xA1\xA1\xD7\xFD\xD7\xFB002 3"
+    101870: "\xA1\xA1\xD7\xFD\xD7\xFB002 4"
+    101872: "\xA1\xA1\xD7\xFD\xD7\xFB002 5"
+    101874: "\xA1\xA1\xD7\xFD\xD7\xFB003"
+    101876: "\xA1\xA1\xD7\xFD\xD7\xFB003 1"
+    101878: "\xA1\xA1\xD7\xFD\xD7\xFB003 2"
+    101880: "\xA1\xA1\xD7\xFD\xD7\xFB003 3"
+    101882: "\xA1\xA1\xD7\xFD\xD7\xFB003 4"
+    101884: "\xA1\xA1\xD7\xFD\xD7\xFB003 5"
+    101886: "\xA1\xA1\xD7\xFD\xD7\xFB004"
+    101888: "\xA1\xA1\xD7\xFD\xD7\xFB004 1"
+    101890: "\xA1\xA1\xD7\xFD\xD7\xFB004 2"
+    101892: "\xA1\xA1\xD7\xFD\xD7\xFB005"
+    101894: "\xA1\xA1\xD7\xFD\xD7\xFB005 1"
+    101896: "\xA1\xA1\xD7\xFD\xD7\xFB006"
+    101898: "\xA1\xA1\xD7\xFD\xD7\xFB006 1"
+    101900: "\xA1\xA1\xD7\xFD\xD7\xFB007"
+    101902: "\xA1\xA1\xD7\xFD\xD7\xFB007 1"
+    101904: "\xA1\xA1\xD7\xFD\xD7\xFB008"
+    101906: "\xA1\xA1\xD7\xFD\xD7\xFB008 1"
+    101908: "\xA1\xA1\xD7\xFD\xD7\xFB009"
+    101910: "\xA1\xA1\xD7\xFD\xD7\xFB009 1"
+    101912: "\xA1\xA1\xD7\xFD\xD7\xFB010"
+    101914: "\xA1\xA1\xD7\xFD\xD7\xFB010 1"
+    101916: "\xA1\xA1\xD7\xFD\xD7\xFB011"
+    101918: "\xA1\xA1\xD7\xFD\xD7\xFB011 1"
+    101920: "\xA1\xA1\xD7\xFD\xD7\xFB012"
+    101922: "\xA1\xA1\xD7\xFD\xD7\xFB012 1"
+    101924: "\xA1\xA1\xD7\xFD\xD7\xFB013"
+    101926: "\xA1\xA1\xD7\xFD\xD7\xFB013 1"
+    101928: "\xA1\xA1\xD7\xFD\xD7\xFB014"
+    101930: "\xA1\xA1\xD7\xFD\xD7\xFB014 1"
+    101932: "\xA1\xA1\xD7\xFD\xD7\xFB015"
+    101934: "\xA1\xA1\xD7\xFD\xD7\xFB015 1"
+    101936: "\xA1\xA1\xD7\xFD\xD7\xFB016"
+    101938: "\xA1\xA1\xD7\xFD\xD7\xFB016 1"
+    101940: "\xA1\xA1\xD7\xFD\xD7\xFB017"
+    101942: "\xA1\xA1\xD7\xFD\xD7\xFB017 1"
+    101944: "\xA1\xA1\xD7\xFD\xD7\xFB018"
+    101946: "\xD7\xFE\xD7\xFC"
+    101948: "\xD7\xFE\xD7\xFC001"
+    101950: "\xD7\xFE\xD7\xFC001 1"
+    101952: "\xD7\xFE\xD7\xFC001 10"
+    101954: "\xD7\xFE\xD7\xFC001 11"
+    101956: "\xD7\xFE\xD7\xFC001 12"
+    101958: "\xD7\xFE\xD7\xFC001 13"
+    101960: "\xD7\xFE\xD7\xFC001 14"
+    101962: "\xD7\xFE\xD7\xFC001 15"
+    101964: "\xD7\xFE\xD7\xFC001 16"
+    101966: "\xD7\xFE\xD7\xFC001 17"
+    101968: "\xD7\xFE\xD7\xFC001 18"
+    101970: "\xD7\xFE\xD7\xFC001 19"
+    101972: "\xD7\xFE\xD7\xFC001 2"
+    101974: "\xD7\xFE\xD7\xFC001 20"
+    101976: "\xD7\xFE\xD7\xFC001 21"
+    101978: "\xD7\xFE\xD7\xFC001 22"
+    101980: "\xD7\xFE\xD7\xFC001 23"
+    101982: "\xD7\xFE\xD7\xFC001 24"
+    101984: "\xD7\xFE\xD7\xFC001 25"
+    101986: "\xD7\xFE\xD7\xFC001 26"
+    101988: "\xD7\xFE\xD7\xFC001 27"
+    101990: "\xD7\xFE\xD7\xFC001 28"
+    101992: "\xD7\xFE\xD7\xFC001 29"
+    101994: "\xD7\xFE\xD7\xFC001 3"
+    101996: "\xD7\xFE\xD7\xFC001 30"
+    101998: "\xD7\xFE\xD7\xFC001 31"
+    102000: "\xD7\xFE\xD7\xFC001 32"
+    102002: "\xD7\xFE\xD7\xFC001 33"
+    102004: "\xD7\xFE\xD7\xFC001 34"
+    102006: "\xD7\xFE\xD7\xFC001 35"
+    102008: "\xD7\xFE\xD7\xFC001 36"
+    102010: "\xD7\xFE\xD7\xFC001 37"
+    102012: "\xD7\xFE\xD7\xFC001 38"
+    102014: "\xD7\xFE\xD7\xFC001 39"
+    102016: "\xD7\xFE\xD7\xFC001 4"
+    102018: "\xD7\xFE\xD7\xFC001 40"
+    102020: "\xD7\xFE\xD7\xFC001 41"
+    102022: "\xD7\xFE\xD7\xFC001 42"
+    102024: "\xD7\xFE\xD7\xFC001 43"
+    102026: "\xD7\xFE\xD7\xFC001 44"
+    102028: "\xD7\xFE\xD7\xFC001 45"
+    102030: "\xD7\xFE\xD7\xFC001 46"
+    102032: "\xD7\xFE\xD7\xFC001 47"
+    102034: "\xD7\xFE\xD7\xFC001 48"
+    102036: "\xD7\xFE\xD7\xFC001 49"
+    102038: "\xD7\xFE\xD7\xFC001 5"
+    102040: "\xD7\xFE\xD7\xFC001 50"
+    102042: "\xD7\xFE\xD7\xFC001 51"
+    102044: "\xD7\xFE\xD7\xFC001 52"
+    102046: "\xD7\xFE\xD7\xFC001 53"
+    102048: "\xD7\xFE\xD7\xFC001 54"
+    102050: "\xD7\xFE\xD7\xFC001 55"
+    102052: "\xD7\xFE\xD7\xFC001 6"
+    102054: "\xD7\xFE\xD7\xFC001 7"
+    102056: "\xD7\xFE\xD7\xFC001 8"
+    102058: "\xD7\xFE\xD7\xFC001 9"
+    102060: "\xD7\xFE\xD7\xFC002"
+    102062: "\xD7\xFE\xD7\xFC002 1"
+    102064: "\xD7\xFE\xD7\xFC002 2"
+    102066: "\xD7\xFE\xD7\xFC002 3"
+    102068: "\xD7\xFE\xD7\xFC002 4"
+    102070: "\xD7\xFE\xD7\xFC002 5"
+    102072: "\xD7\xFE\xD7\xFC003"
+    102074: "\xD7\xFE\xD7\xFC003 1"
+    102076: "\xD7\xFE\xD7\xFC003 2"
+    102078: "\xD7\xFE\xD7\xFC003 3"
+    102080: "\xD7\xFE\xD7\xFC003 4"
+    102082: "\xD7\xFE\xD7\xFC003 5"
+    102084: "\xD7\xFE\xD7\xFC004"
+    102086: "\xD7\xFE\xD7\xFC004 1"
+    102088: "\xD7\xFE\xD7\xFC004 2"
+    102090: "\xD7\xFE\xD7\xFC005"
+    102092: "\xD7\xFE\xD7\xFC005 1"
+    102094: "\xD7\xFE\xD7\xFC006"
+    102096: "\xD7\xFE\xD7\xFC006 1"
+    102098: "\xD7\xFE\xD7\xFC007"
+    102100: "\xD7\xFE\xD7\xFC007 1"
+    102102: "\xD7\xFE\xD7\xFC008"
+    102104: "\xD7\xFE\xD7\xFC008 1"
+    102106: "\xD7\xFE\xD7\xFC009"
+    102108: "\xD7\xFE\xD7\xFC009 1"
+    102110: "\xD7\xFE\xD7\xFC010"
+    102112: "\xD7\xFE\xD7\xFC010 1"
+    102114: "\xD7\xFE\xD7\xFC011"
+    102116: "\xD7\xFE\xD7\xFC011 1"
+    102118: "\xD7\xFE\xD7\xFC012"
+    102120: "\xD7\xFE\xD7\xFC012 1"
+    102122: "\xD7\xFE\xD7\xFC013"
+    102124: "\xD7\xFE\xD7\xFC013 1"
+    102126: "\xD7\xFE\xD7\xFC014"
+    102128: "\xD7\xFE\xD7\xFC014 1"
+    102130: "\xD7\xFE\xD7\xFC015"
+    102132: "\xD7\xFE\xD7\xFC015 1"
+    102134: "\xD7\xFE\xD7\xFC016"
+    102136: "\xD7\xFE\xD7\xFC016 1"
+    102138: "\xD7\xFE\xD7\xFC017"
+    102140: "\xD7\xFE\xD7\xFC017 1"
+    102142: "\xD7\xFE\xD7\xFC018"
+    400000: back
+    400002: Box004
+    400004: Box005
+    400006: Box005 1
+    400008: Box007
+    400010: Box010
+    400012: Box011
+    400014: Box012
+    400016: Box013
+    400018: Box014
+    400020: Box015
+    400022: Box016
+    400024: Box017
+    400026: Box018
+    400028: Box019
+    400030: Box020
+    400032: Box021
+    400034: Box022
+    400036: Box023
+    400038: Box024
+    400040: Box025
+    400042: Box026
+    400044: Box027
+    400046: Box028
+    400048: Box029
+    400050: Box030
+    400052: Box031
+    400054: Box032
+    400056: Box033
+    400058: Box034
+    400060: Box035
+    400062: Box036
+    400064: Box037
+    400066: Cylinder001
+    400068: Cylinder002
+    400070: Cylinder003
+    400072: Cylinder004
+    400074: Cylinder005
+    400076: Cylinder006
+    400078: Cylinder006 1
+    400080: Cylinder007
+    400082: Cylinder007 1
+    400084: Cylinder008
+    400086: Cylinder008 1
+    400088: Cylinder009
+    400090: Cylinder009 1
+    400092: Cylinder010
+    400094: Cylinder010 1
+    400096: Cylinder011
+    400098: Cylinder011 1
+    400100: Cylinder012
+    400102: Cylinder012 1
+    400104: Cylinder013
+    400106: Cylinder014
+    400108: Cylinder014 1
+    400110: Cylinder015
+    400112: Cylinder016
+    400114: Cylinder017
+    400116: Cylinder018
+    400118: Cylinder019
+    400120: Cylinder020
+    400122: Cylinder021
+    400124: Cylinder022
+    400126: Cylinder023
+    400128: Cylinder023 1
+    400130: Cylinder024
+    400132: Cylinder024 1
+    400134: Cylinder025
+    400136: Cylinder025 1
+    400138: Cylinder026
+    400140: Cylinder026 1
+    400142: Cylinder027
+    400144: Cylinder028
+    400146: Cylinder029
+    400148: Cylinder030
+    400150: Cylinder031
+    400152: Cylinder032
+    400154: Cylinder033
+    400156: Cylinder033 1
+    400158: Cylinder034
+    400160: Cylinder034 1
+    400162: Cylinder039
+    400164: Cylinder040
+    400166: Cylinder046
+    400168: Cylinder047
+    400170: Cylinder049
+    400172: Cylinder050
+    400174: Cylinder051
+    400176: Cylinder052
+    400178: Cylinder053
+    400180: Cylinder055
+    400182: Cylinder056
+    400184: Cylinder057
+    400186: Cylinder057 1
+    400188: Cylinder058
+    400190: Cylinder058 1
+    400192: Cylinder059
+    400194: Cylinder059 1
+    400196: Cylinder060
+    400198: Cylinder060 1
+    400200: Cylinder082
+    400202: Cylinder094
+    400204: Cylinder095
+    400206: Cylinder096
+    400208: Cylinder097
+    400210: Cylinder098
+    400212: Cylinder099
+    400214: Cylinder100
+    400216: Cylinder101
+    400218: Cylinder106
+    400220: Cylinder107
+    400222: Cylinder108
+    400224: Cylinder109
+    400226: Cylinder110
+    400228: Cylinder111
+    400230: Cylinder112
+    400232: Cylinder113
+    400234: Cylinder114
+    400236: Cylinder115
+    400238: Cylinder116
+    400240: Cylinder117
+    400242: Cylinder125
+    400244: Cylinder126
+    400246: Cylinder127
+    400248: Cylinder128
+    400250: environmentFog002
+    400252: environmentFog002 1
+    400254: environmentFog002 10
+    400256: environmentFog002 11
+    400258: environmentFog002 12
+    400260: environmentFog002 13
+    400262: environmentFog002 14
+    400264: environmentFog002 15
+    400266: environmentFog002 16
+    400268: environmentFog002 17
+    400270: environmentFog002 18
+    400272: environmentFog002 19
+    400274: environmentFog002 2
+    400276: environmentFog002 20
+    400278: environmentFog002 21
+    400280: environmentFog002 22
+    400282: environmentFog002 23
+    400284: environmentFog002 3
+    400286: environmentFog002 4
+    400288: environmentFog002 5
+    400290: environmentFog002 6
+    400292: environmentFog002 7
+    400294: environmentFog002 8
+    400296: environmentFog002 9
+    400298: environmentFog003
+    400300: environmentFog003 1
+    400302: environmentFog003 2
+    400304: environmentFog004
+    400306: environmentFog004 1
+    400308: environmentFog004 2
+    400310: environmentFog005
+    400312: environmentFog006
+    400314: environmentFog007
+    400316: environmentFog008
+    400318: environmentFog009
+    400320: environmentFog010
+    400322: environmentFog011
+    400324: environmentFog012
+    400326: environmentFog013
+    400328: environmentFog014
+    400330: environmentFog1
+    400332: environmentFog1 1
+    400334: environmentFog1 2
+    400336: environmentFog1 3
+    400338: environmentFog1 4
+    400340: environmentFog1 5
+    400342: environmentFog1 6
+    400344: environmentFog1 7
+    400346: FRONT
+    400348: Gengon001
+    400350: Gengon002
+    400352: Gengon003
+    400354: Gengon004
+    400356: Gengon005
+    400358: Gengon006
+    400360: Gengon007
+    400362: Gengon008
+    400364: Gengon026
+    400366: Gengon028
+    400368: Gengon029
+    400370: Gengon030
+    400372: Gengon031
+    400374: Gengon040
+    400376: Gengon041
+    400378: Gengon042
+    400380: Gengon043
+    400382: Gengon044
+    400384: Gengon045
+    400386: Gengon046
+    400388: Gengon047
+    400390: Gengon048
+    400392: Gengon049
+    400394: Gengon050
+    400396: Group001
+    400398: Group002
+    400400: Group004
+    400402: Group007
+    400404: Group011
+    400406: Group033
+    400408: Group034
+    400410: Group035
+    400412: Group036
+    400414: Group037
+    400416: Group038
+    400418: Group039
+    400420: Group040
+    400422: Group041
+    400424: Group042
+    400426: Group043
+    400428: Group044
+    400430: Group045
+    400432: Group046
+    400434: Group047
+    400436: Group048
+    400438: Group049
+    400440: Group052
+    400442: Group053
+    400444: Group054
+    400446: Group055
+    400448: Group056
+    400450: Helix001
+    400452: Helix002
+    400454: Helix003
+    400456: LIGHT
+    400458: LIGHT001
+    400460: Line003
+    400462: Line004
+    400464: Line005
+    400466: Line006
+    400468: Line007
+    400470: Line008
+    400472: Line009
+    400474: Line010
+    400476: Line011
+    400478: Line012
+    400480: Line013
+    400482: Line014
+    400484: Line015
+    400486: Line016
+    400488: Line017
+    400490: Line018
+    400492: Line019
+    400494: Line020
+    400496: Line021
+    400498: Line022
+    400500: Line024
+    400502: Line026
+    400504: Line027
+    400506: Line028
+    400508: Line1069
+    400510: Line1070
+    400512: Line1071
+    400514: Line1072
+    400516: Line1073
+    400518: Line1074
+    400520: Line1075
+    400522: Line1076
+    400524: Line1077
+    400526: Line1078
+    400528: Line1079
+    400530: Line1080
+    400532: Line1081
+    400534: Line1082
+    400536: Line1083
+    400538: Line1084
+    400540: Line1085
+    400542: Line1086
+    400544: Line1087
+    400546: Line1088
+    400548: Line1089
+    400550: Line1090
+    400552: Line1091
+    400554: Line1092
+    400556: Line1093
+    400558: Line1094
+    400560: Line1095
+    400562: Line1096
+    400564: Line1097
+    400566: Line1098
+    400568: Line1099
+    400570: Line1100
+    400572: Line1101
+    400574: Line1102
+    400576: Line1103
+    400578: Line1104
+    400580: Line1105
+    400582: Line1106
+    400584: Line1107
+    400586: Line1108
+    400588: Line1109
+    400590: Line1110
+    400592: Line1111
+    400594: Line1112
+    400596: Line1113
+    400598: Line1114
+    400600: Line1115
+    400602: Line1116
+    400604: Line1117
+    400606: Line1118
+    400608: Line1119
+    400610: Line1120
+    400612: Line1121
+    400614: Line1122
+    400616: Line1123
+    400618: Line1124
+    400620: Line1125
+    400622: Line1126
+    400624: Line1127
+    400626: Line1128
+    400628: Line1129
+    400630: Line1130
+    400632: Line1131
+    400634: Line1132
+    400636: Line1133
+    400638: Line1134
+    400640: Line1135
+    400642: Line1136
+    400644: Line1137
+    400646: Line1138
+    400648: Line1139
+    400650: Line1140
+    400652: Line1141
+    400654: Line1142
+    400656: Line1143
+    400658: Line1144
+    400660: Line1145
+    400662: Line1146
+    400664: Line1147
+    400666: Line1148
+    400668: Line1149
+    400670: Line1150
+    400672: Line1151
+    400674: Line1152
+    400676: Line1153
+    400678: Line1154
+    400680: Line1155
+    400682: Line1156
+    400684: Line1157
+    400686: Line1158
+    400688: Line1159
+    400690: Line1160
+    400692: Line1161
+    400694: Line1162
+    400696: Line1163
+    400698: Line1164
+    400700: Line1165
+    400702: Line1166
+    400704: Line1167
+    400706: Line1168
+    400708: Line1169
+    400710: Line1170
+    400712: Line1171
+    400714: Line1172
+    400716: Line1173
+    400718: Line1174
+    400720: Line1175
+    400722: Line1176
+    400724: Line1177
+    400726: Line1178
+    400728: Line1179
+    400730: Line1180
+    400732: Line1181
+    400734: Line1182
+    400736: Line1183
+    400738: Line1184
+    400740: Line1185
+    400742: Line1186
+    400744: Line1187
+    400746: Line1188
+    400748: Line1189
+    400750: Line1190
+    400752: Line1191
+    400754: Line1192
+    400756: Line1193
+    400758: Line1194
+    400760: Line1195
+    400762: Line1196
+    400764: Line1197
+    400766: Line1198
+    400768: Line1199
+    400770: Line1200
+    400772: Line1201
+    400774: Line1202
+    400776: Line1203
+    400778: Line1204
+    400780: Line1205
+    400782: Line1206
+    400784: Line1207
+    400786: Line1208
+    400788: Line1209
+    400790: Line1210
+    400792: Line1211
+    400794: Line1212
+    400796: Line1213
+    400798: Line1214
+    400800: Line1215
+    400802: Line1216
+    400804: Line1217
+    400806: Line1218
+    400808: Line1219
+    400810: Line1220
+    400812: Line1221
+    400814: Line1222
+    400816: Line1223
+    400818: Line1224
+    400820: Line1225
+    400822: Line1226
+    400824: Line1227
+    400826: Line1228
+    400828: Line1229
+    400830: Line1230
+    400832: Line1231
+    400834: Line1232
+    400836: Line1233
+    400838: Line1234
+    400840: Line1235
+    400842: Line1236
+    400844: Line1237
+    400846: Line1238
+    400848: Line1239
+    400850: Line1240
+    400852: Line1241
+    400854: Line1242
+    400856: Line1243
+    400858: Line1244
+    400860: Line1245
+    400862: Line1246
+    400864: Line1247
+    400866: Line1248
+    400868: Line1249
+    400870: Line1250
+    400872: Line1251
+    400874: Line1252
+    400876: Line1253
+    400878: Line1254
+    400880: Line1255
+    400882: Line1256
+    400884: Line1257
+    400886: Line1258
+    400888: Line1259
+    400890: Line1260
+    400892: Line1261
+    400894: Line1262
+    400896: Line1263
+    400898: Line1264
+    400900: Line1265
+    400902: Line1266
+    400904: Line1267
+    400906: Line1268
+    400908: Line1269
+    400910: Line1270
+    400912: Line1271
+    400914: Line1272
+    400916: Line1273
+    400918: Line1274
+    400920: Line1275
+    400922: Line1276
+    400924: Line1277
+    400926: Line1278
+    400928: Line1279
+    400930: Line1280
+    400932: Line1281
+    400934: Line1282
+    400936: Line1283
+    400938: Line1284
+    400940: Line1285
+    400942: Line1286
+    400944: Line1287
+    400946: Line1288
+    400948: Line1289
+    400950: Line1290
+    400952: Line1291
+    400954: Line1292
+    400956: Line1293
+    400958: Line1294
+    400960: Line1295
+    400962: Line1296
+    400964: Line1297
+    400966: Line1298
+    400968: Line1299
+    400970: Line1300
+    400972: Line1301
+    400974: Line1302
+    400976: Line1303
+    400978: Line1304
+    400980: Line1305
+    400982: Line1306
+    400984: Line1307
+    400986: Line1308
+    400988: Line1309
+    400990: Line1310
+    400992: Line1311
+    400994: Line1312
+    400996: Line1313
+    400998: Line1314
+    401000: Line1315
+    401002: Line1316
+    401004: Line1317
+    401006: Line1318
+    401008: Line1319
+    401010: Line1320
+    401012: Line1321
+    401014: Line1322
+    401016: Line1323
+    401018: Line1324
+    401020: Line1325
+    401022: Line1326
+    401024: Line1327
+    401026: Line1328
+    401028: Line1329
+    401030: Line1330
+    401032: Line1331
+    401034: Line1332
+    401036: Line1333
+    401038: Line1334
+    401040: Line1335
+    401042: Line1336
+    401044: Line1337
+    401046: Line1338
+    401048: Line1339
+    401050: Line1340
+    401052: Line1341
+    401054: Line1342
+    401056: Line1343
+    401058: Line1344
+    401060: Line1345
+    401062: Line1346
+    401064: Line1347
+    401066: Line1348
+    401068: Line1349
+    401070: Line1350
+    401072: Line1351
+    401074: Line1352
+    401076: Line1353
+    401078: Line1354
+    401080: Line1355
+    401082: Line1356
+    401084: Line1357
+    401086: Line1358
+    401088: Line1359
+    401090: Line1360
+    401092: Line1361
+    401094: Line1362
+    401096: Line1363
+    401098: Line1364
+    401100: Line1365
+    401102: Line1366
+    401104: Line1367
+    401106: Line1368
+    401108: Line1369
+    401110: Line1370
+    401112: Line1371
+    401114: Line1372
+    401116: Line1373
+    401118: Line1374
+    401120: Line1375
+    401122: Line1376
+    401124: Line1377
+    401126: Line1378
+    401128: Line1379
+    401130: Line1380
+    401132: Line1381
+    401134: Line1382
+    401136: Line1383
+    401138: Line1384
+    401140: Line1385
+    401142: Line1386
+    401144: Line1387
+    401146: Line1388
+    401148: Line1389
+    401150: Line1390
+    401152: Line1391
+    401154: Line1392
+    401156: Line1393
+    401158: Line1394
+    401160: Line1395
+    401162: Line1396
+    401164: Line1397
+    401166: Line1398
+    401168: Line1399
+    401170: Line1400
+    401172: Line1401
+    401174: Line1402
+    401176: Line1403
+    401178: Line1404
+    401180: Line1405
+    401182: Line1406
+    401184: Line1407
+    401186: Line1408
+    401188: Line1409
+    401190: Line1410
+    401192: Line1411
+    401194: Line1412
+    401196: Line1413
+    401198: Line1414
+    401200: Line1415
+    401202: Line1416
+    401204: Line1417
+    401206: Line1418
+    401208: Line1419
+    401210: Line1420
+    401212: Line1421
+    401214: Line1422
+    401216: Line1423
+    401218: Line1424
+    401220: Line1425
+    401222: Line1426
+    401224: Line1427
+    401226: Line1428
+    401228: Line1429
+    401230: Line1430
+    401232: Line1431
+    401234: Line1432
+    401236: Line1433
+    401238: Line1434
+    401240: Line1435
+    401242: Line1436
+    401244: Line1437
+    401246: Line1438
+    401248: Line1439
+    401250: Line1440
+    401252: Line1441
+    401254: Line1442
+    401256: Line1443
+    401258: Line1444
+    401260: Line1445
+    401262: Line1446
+    401264: Line1447
+    401266: Line1448
+    401268: Line1449
+    401270: Line1450
+    401272: Line1451
+    401274: Line1452
+    401276: Line1459
+    401278: Line1473
+    401280: Line1474
+    401282: Line1475
+    401284: Line1476
+    401286: Line1484
+    401288: Line1485
+    401290: Line1507
+    401292: Line1508
+    401294: Line1509
+    401296: Line1510
+    401298: Line1511
+    401300: Line1512
+    401302: //RootNode
+    401304: Object001
+    401306: Object002
+    401308: Object003
+    401310: Object004
+    401312: Object005
+    401314: Object006
+    401316: Object006 1
+    401318: Object007
+    401320: Object008
+    401322: Object009
+    401324: Object010
+    401326: Object011
+    401328: Object012
+    401330: Object013
+    401332: Object015
+    401334: Object016
+    401336: Object019
+    401338: Object020
+    401340: Object021
+    401342: Object022
+    401344: Object023
+    401346: Object024
+    401348: Object025
+    401350: Object026
+    401352: Object027
+    401354: place3dTexture003
+    401356: place3dTexture003 1
+    401358: place3dTexture003 10
+    401360: place3dTexture003 11
+    401362: place3dTexture003 12
+    401364: place3dTexture003 13
+    401366: place3dTexture003 14
+    401368: place3dTexture003 15
+    401370: place3dTexture003 16
+    401372: place3dTexture003 17
+    401374: place3dTexture003 18
+    401376: place3dTexture003 19
+    401378: place3dTexture003 2
+    401380: place3dTexture003 20
+    401382: place3dTexture003 21
+    401384: place3dTexture003 22
+    401386: place3dTexture003 23
+    401388: place3dTexture003 3
+    401390: place3dTexture003 4
+    401392: place3dTexture003 5
+    401394: place3dTexture003 6
+    401396: place3dTexture003 7
+    401398: place3dTexture003 8
+    401400: place3dTexture003 9
+    401402: place3dTexture004
+    401404: place3dTexture004 1
+    401406: place3dTexture004 10
+    401408: place3dTexture004 11
+    401410: place3dTexture004 12
+    401412: place3dTexture004 13
+    401414: place3dTexture004 14
+    401416: place3dTexture004 15
+    401418: place3dTexture004 16
+    401420: place3dTexture004 17
+    401422: place3dTexture004 18
+    401424: place3dTexture004 19
+    401426: place3dTexture004 2
+    401428: place3dTexture004 20
+    401430: place3dTexture004 21
+    401432: place3dTexture004 22
+    401434: place3dTexture004 23
+    401436: place3dTexture004 3
+    401438: place3dTexture004 4
+    401440: place3dTexture004 5
+    401442: place3dTexture004 6
+    401444: place3dTexture004 7
+    401446: place3dTexture004 8
+    401448: place3dTexture004 9
+    401450: place3dTexture005
+    401452: place3dTexture005 1
+    401454: place3dTexture005 2
+    401456: place3dTexture006
+    401458: place3dTexture006 1
+    401460: place3dTexture006 2
+    401462: place3dTexture007
+    401464: place3dTexture007 1
+    401466: place3dTexture007 2
+    401468: place3dTexture008
+    401470: place3dTexture008 1
+    401472: place3dTexture008 2
+    401474: place3dTexture009
+    401476: place3dTexture010
+    401478: place3dTexture011
+    401480: place3dTexture012
+    401482: place3dTexture013
+    401484: place3dTexture014
+    401486: place3dTexture015
+    401488: place3dTexture016
+    401490: place3dTexture017
+    401492: place3dTexture018
+    401494: place3dTexture019
+    401496: place3dTexture020
+    401498: place3dTexture021
+    401500: place3dTexture022
+    401502: place3dTexture023
+    401504: place3dTexture024
+    401506: place3dTexture025
+    401508: place3dTexture026
+    401510: place3dTexture027
+    401512: place3dTexture028
+    401514: place3dTexture1
+    401516: place3dTexture1 1
+    401518: place3dTexture1 2
+    401520: place3dTexture1 3
+    401522: place3dTexture1 4
+    401524: place3dTexture1 5
+    401526: place3dTexture1 6
+    401528: place3dTexture1 7
+    401530: place3dTexture2
+    401532: place3dTexture2 1
+    401534: place3dTexture2 2
+    401536: place3dTexture2 3
+    401538: place3dTexture2 4
+    401540: place3dTexture2 5
+    401542: place3dTexture2 6
+    401544: place3dTexture2 7
+    401546: Plane002
+    401548: Plane004
+    401550: Plane005
+    401552: Plane006
+    401554: Plane007
+    401556: Plane008
+    401558: Plane009
+    401560: Plane010
+    401562: Plane011
+    401564: Plane012
+    401566: Plane013
+    401568: Plane014
+    401570: Plane015
+    401572: Plane016
+    401574: Plane017
+    401576: Plane018
+    401578: Plane047
+    401580: Plane055
+    401582: Plane056
+    401584: Plane057
+    401586: Plane058
+    401588: Plane064
+    401590: Plane065
+    401592: Plane066
+    401594: Plane067
+    401596: Plane068
+    401598: Plane069
+    401600: Plane070
+    401602: Plane071
+    401604: Plane072
+    401606: Plane079
+    401608: Plane080
+    401610: Plane081
+    401612: Plane082
+    401614: Plane083
+    401616: Plane084
+    401618: Plane085
+    401620: Plane086
+    401622: Plane087
+    401624: Plane088
+    401626: Plane089
+    401628: Plane090
+    401630: Plane091
+    401632: Plane092
+    401634: Plane093
+    401636: Plane094
+    401638: Plane095
+    401640: Plane096
+    401642: Plane097
+    401644: Plane098
+    401646: Plane099
+    401648: Plane100
+    401650: Plane101
+    401652: Plane102
+    401654: Plane103
+    401656: Plane104
+    401658: Plane105
+    401660: Plane106
+    401662: Plane107
+    401664: Plane108
+    401666: Plane109
+    401668: Plane110
+    401670: Plane111
+    401672: Plane112
+    401674: Plane113
+    401676: Plane114
+    401678: Plane115
+    401680: Plane116
+    401682: Plane117
+    401684: Plane118
+    401686: Plane119
+    401688: Plane120
+    401690: Plane121
+    401692: Plane122
+    401694: Plane123
+    401696: RIM
+    401698: RIM001
+    401700: Sphere001
+    401702: stanmd
+    401704: Text005
+    401706: Torus001
+    401708: Torus004
+    401710: Torus005
+    401712: Torus006
+    401714: Tube001
+    401716: Tube005
+    401718: Tube006
+    401720: Tube007
+    401722: Tube008
+    401724: Tube009
+    401726: Tube010
+    401728: Tube011
+    401730: Tube012
+    401732: Tube013
+    401734: Tube014
+    401736: Tube015
+    401738: Tube016
+    401740: Tube017
+    401742: Tube035
+    401744: Tube037
+    401746: Tube038
+    401748: "\xA1\xA1\xD7\xFD\xD7\xFB"
+    401750: "\xA1\xA1\xD7\xFD\xD7\xFB001"
+    401752: "\xA1\xA1\xD7\xFD\xD7\xFB001 1"
+    401754: "\xA1\xA1\xD7\xFD\xD7\xFB001 10"
+    401756: "\xA1\xA1\xD7\xFD\xD7\xFB001 11"
+    401758: "\xA1\xA1\xD7\xFD\xD7\xFB001 12"
+    401760: "\xA1\xA1\xD7\xFD\xD7\xFB001 13"
+    401762: "\xA1\xA1\xD7\xFD\xD7\xFB001 14"
+    401764: "\xA1\xA1\xD7\xFD\xD7\xFB001 15"
+    401766: "\xA1\xA1\xD7\xFD\xD7\xFB001 16"
+    401768: "\xA1\xA1\xD7\xFD\xD7\xFB001 17"
+    401770: "\xA1\xA1\xD7\xFD\xD7\xFB001 18"
+    401772: "\xA1\xA1\xD7\xFD\xD7\xFB001 19"
+    401774: "\xA1\xA1\xD7\xFD\xD7\xFB001 2"
+    401776: "\xA1\xA1\xD7\xFD\xD7\xFB001 20"
+    401778: "\xA1\xA1\xD7\xFD\xD7\xFB001 21"
+    401780: "\xA1\xA1\xD7\xFD\xD7\xFB001 22"
+    401782: "\xA1\xA1\xD7\xFD\xD7\xFB001 23"
+    401784: "\xA1\xA1\xD7\xFD\xD7\xFB001 24"
+    401786: "\xA1\xA1\xD7\xFD\xD7\xFB001 25"
+    401788: "\xA1\xA1\xD7\xFD\xD7\xFB001 26"
+    401790: "\xA1\xA1\xD7\xFD\xD7\xFB001 27"
+    401792: "\xA1\xA1\xD7\xFD\xD7\xFB001 28"
+    401794: "\xA1\xA1\xD7\xFD\xD7\xFB001 29"
+    401796: "\xA1\xA1\xD7\xFD\xD7\xFB001 3"
+    401798: "\xA1\xA1\xD7\xFD\xD7\xFB001 30"
+    401800: "\xA1\xA1\xD7\xFD\xD7\xFB001 31"
+    401802: "\xA1\xA1\xD7\xFD\xD7\xFB001 32"
+    401804: "\xA1\xA1\xD7\xFD\xD7\xFB001 33"
+    401806: "\xA1\xA1\xD7\xFD\xD7\xFB001 34"
+    401808: "\xA1\xA1\xD7\xFD\xD7\xFB001 35"
+    401810: "\xA1\xA1\xD7\xFD\xD7\xFB001 36"
+    401812: "\xA1\xA1\xD7\xFD\xD7\xFB001 37"
+    401814: "\xA1\xA1\xD7\xFD\xD7\xFB001 38"
+    401816: "\xA1\xA1\xD7\xFD\xD7\xFB001 39"
+    401818: "\xA1\xA1\xD7\xFD\xD7\xFB001 4"
+    401820: "\xA1\xA1\xD7\xFD\xD7\xFB001 40"
+    401822: "\xA1\xA1\xD7\xFD\xD7\xFB001 41"
+    401824: "\xA1\xA1\xD7\xFD\xD7\xFB001 42"
+    401826: "\xA1\xA1\xD7\xFD\xD7\xFB001 43"
+    401828: "\xA1\xA1\xD7\xFD\xD7\xFB001 44"
+    401830: "\xA1\xA1\xD7\xFD\xD7\xFB001 45"
+    401832: "\xA1\xA1\xD7\xFD\xD7\xFB001 46"
+    401834: "\xA1\xA1\xD7\xFD\xD7\xFB001 47"
+    401836: "\xA1\xA1\xD7\xFD\xD7\xFB001 48"
+    401838: "\xA1\xA1\xD7\xFD\xD7\xFB001 49"
+    401840: "\xA1\xA1\xD7\xFD\xD7\xFB001 5"
+    401842: "\xA1\xA1\xD7\xFD\xD7\xFB001 50"
+    401844: "\xA1\xA1\xD7\xFD\xD7\xFB001 51"
+    401846: "\xA1\xA1\xD7\xFD\xD7\xFB001 52"
+    401848: "\xA1\xA1\xD7\xFD\xD7\xFB001 53"
+    401850: "\xA1\xA1\xD7\xFD\xD7\xFB001 54"
+    401852: "\xA1\xA1\xD7\xFD\xD7\xFB001 55"
+    401854: "\xA1\xA1\xD7\xFD\xD7\xFB001 6"
+    401856: "\xA1\xA1\xD7\xFD\xD7\xFB001 7"
+    401858: "\xA1\xA1\xD7\xFD\xD7\xFB001 8"
+    401860: "\xA1\xA1\xD7\xFD\xD7\xFB001 9"
+    401862: "\xA1\xA1\xD7\xFD\xD7\xFB002"
+    401864: "\xA1\xA1\xD7\xFD\xD7\xFB002 1"
+    401866: "\xA1\xA1\xD7\xFD\xD7\xFB002 2"
+    401868: "\xA1\xA1\xD7\xFD\xD7\xFB002 3"
+    401870: "\xA1\xA1\xD7\xFD\xD7\xFB002 4"
+    401872: "\xA1\xA1\xD7\xFD\xD7\xFB002 5"
+    401874: "\xA1\xA1\xD7\xFD\xD7\xFB003"
+    401876: "\xA1\xA1\xD7\xFD\xD7\xFB003 1"
+    401878: "\xA1\xA1\xD7\xFD\xD7\xFB003 2"
+    401880: "\xA1\xA1\xD7\xFD\xD7\xFB003 3"
+    401882: "\xA1\xA1\xD7\xFD\xD7\xFB003 4"
+    401884: "\xA1\xA1\xD7\xFD\xD7\xFB003 5"
+    401886: "\xA1\xA1\xD7\xFD\xD7\xFB004"
+    401888: "\xA1\xA1\xD7\xFD\xD7\xFB004 1"
+    401890: "\xA1\xA1\xD7\xFD\xD7\xFB004 2"
+    401892: "\xA1\xA1\xD7\xFD\xD7\xFB005"
+    401894: "\xA1\xA1\xD7\xFD\xD7\xFB005 1"
+    401896: "\xA1\xA1\xD7\xFD\xD7\xFB006"
+    401898: "\xA1\xA1\xD7\xFD\xD7\xFB006 1"
+    401900: "\xA1\xA1\xD7\xFD\xD7\xFB007"
+    401902: "\xA1\xA1\xD7\xFD\xD7\xFB007 1"
+    401904: "\xA1\xA1\xD7\xFD\xD7\xFB008"
+    401906: "\xA1\xA1\xD7\xFD\xD7\xFB008 1"
+    401908: "\xA1\xA1\xD7\xFD\xD7\xFB009"
+    401910: "\xA1\xA1\xD7\xFD\xD7\xFB009 1"
+    401912: "\xA1\xA1\xD7\xFD\xD7\xFB010"
+    401914: "\xA1\xA1\xD7\xFD\xD7\xFB010 1"
+    401916: "\xA1\xA1\xD7\xFD\xD7\xFB011"
+    401918: "\xA1\xA1\xD7\xFD\xD7\xFB011 1"
+    401920: "\xA1\xA1\xD7\xFD\xD7\xFB012"
+    401922: "\xA1\xA1\xD7\xFD\xD7\xFB012 1"
+    401924: "\xA1\xA1\xD7\xFD\xD7\xFB013"
+    401926: "\xA1\xA1\xD7\xFD\xD7\xFB013 1"
+    401928: "\xA1\xA1\xD7\xFD\xD7\xFB014"
+    401930: "\xA1\xA1\xD7\xFD\xD7\xFB014 1"
+    401932: "\xA1\xA1\xD7\xFD\xD7\xFB015"
+    401934: "\xA1\xA1\xD7\xFD\xD7\xFB015 1"
+    401936: "\xA1\xA1\xD7\xFD\xD7\xFB016"
+    401938: "\xA1\xA1\xD7\xFD\xD7\xFB016 1"
+    401940: "\xA1\xA1\xD7\xFD\xD7\xFB017"
+    401942: "\xA1\xA1\xD7\xFD\xD7\xFB017 1"
+    401944: "\xA1\xA1\xD7\xFD\xD7\xFB018"
+    401946: "\xD7\xFE\xD7\xFC"
+    401948: "\xD7\xFE\xD7\xFC001"
+    401950: "\xD7\xFE\xD7\xFC001 1"
+    401952: "\xD7\xFE\xD7\xFC001 10"
+    401954: "\xD7\xFE\xD7\xFC001 11"
+    401956: "\xD7\xFE\xD7\xFC001 12"
+    401958: "\xD7\xFE\xD7\xFC001 13"
+    401960: "\xD7\xFE\xD7\xFC001 14"
+    401962: "\xD7\xFE\xD7\xFC001 15"
+    401964: "\xD7\xFE\xD7\xFC001 16"
+    401966: "\xD7\xFE\xD7\xFC001 17"
+    401968: "\xD7\xFE\xD7\xFC001 18"
+    401970: "\xD7\xFE\xD7\xFC001 19"
+    401972: "\xD7\xFE\xD7\xFC001 2"
+    401974: "\xD7\xFE\xD7\xFC001 20"
+    401976: "\xD7\xFE\xD7\xFC001 21"
+    401978: "\xD7\xFE\xD7\xFC001 22"
+    401980: "\xD7\xFE\xD7\xFC001 23"
+    401982: "\xD7\xFE\xD7\xFC001 24"
+    401984: "\xD7\xFE\xD7\xFC001 25"
+    401986: "\xD7\xFE\xD7\xFC001 26"
+    401988: "\xD7\xFE\xD7\xFC001 27"
+    401990: "\xD7\xFE\xD7\xFC001 28"
+    401992: "\xD7\xFE\xD7\xFC001 29"
+    401994: "\xD7\xFE\xD7\xFC001 3"
+    401996: "\xD7\xFE\xD7\xFC001 30"
+    401998: "\xD7\xFE\xD7\xFC001 31"
+    402000: "\xD7\xFE\xD7\xFC001 32"
+    402002: "\xD7\xFE\xD7\xFC001 33"
+    402004: "\xD7\xFE\xD7\xFC001 34"
+    402006: "\xD7\xFE\xD7\xFC001 35"
+    402008: "\xD7\xFE\xD7\xFC001 36"
+    402010: "\xD7\xFE\xD7\xFC001 37"
+    402012: "\xD7\xFE\xD7\xFC001 38"
+    402014: "\xD7\xFE\xD7\xFC001 39"
+    402016: "\xD7\xFE\xD7\xFC001 4"
+    402018: "\xD7\xFE\xD7\xFC001 40"
+    402020: "\xD7\xFE\xD7\xFC001 41"
+    402022: "\xD7\xFE\xD7\xFC001 42"
+    402024: "\xD7\xFE\xD7\xFC001 43"
+    402026: "\xD7\xFE\xD7\xFC001 44"
+    402028: "\xD7\xFE\xD7\xFC001 45"
+    402030: "\xD7\xFE\xD7\xFC001 46"
+    402032: "\xD7\xFE\xD7\xFC001 47"
+    402034: "\xD7\xFE\xD7\xFC001 48"
+    402036: "\xD7\xFE\xD7\xFC001 49"
+    402038: "\xD7\xFE\xD7\xFC001 5"
+    402040: "\xD7\xFE\xD7\xFC001 50"
+    402042: "\xD7\xFE\xD7\xFC001 51"
+    402044: "\xD7\xFE\xD7\xFC001 52"
+    402046: "\xD7\xFE\xD7\xFC001 53"
+    402048: "\xD7\xFE\xD7\xFC001 54"
+    402050: "\xD7\xFE\xD7\xFC001 55"
+    402052: "\xD7\xFE\xD7\xFC001 6"
+    402054: "\xD7\xFE\xD7\xFC001 7"
+    402056: "\xD7\xFE\xD7\xFC001 8"
+    402058: "\xD7\xFE\xD7\xFC001 9"
+    402060: "\xD7\xFE\xD7\xFC002"
+    402062: "\xD7\xFE\xD7\xFC002 1"
+    402064: "\xD7\xFE\xD7\xFC002 2"
+    402066: "\xD7\xFE\xD7\xFC002 3"
+    402068: "\xD7\xFE\xD7\xFC002 4"
+    402070: "\xD7\xFE\xD7\xFC002 5"
+    402072: "\xD7\xFE\xD7\xFC003"
+    402074: "\xD7\xFE\xD7\xFC003 1"
+    402076: "\xD7\xFE\xD7\xFC003 2"
+    402078: "\xD7\xFE\xD7\xFC003 3"
+    402080: "\xD7\xFE\xD7\xFC003 4"
+    402082: "\xD7\xFE\xD7\xFC003 5"
+    402084: "\xD7\xFE\xD7\xFC004"
+    402086: "\xD7\xFE\xD7\xFC004 1"
+    402088: "\xD7\xFE\xD7\xFC004 2"
+    402090: "\xD7\xFE\xD7\xFC005"
+    402092: "\xD7\xFE\xD7\xFC005 1"
+    402094: "\xD7\xFE\xD7\xFC006"
+    402096: "\xD7\xFE\xD7\xFC006 1"
+    402098: "\xD7\xFE\xD7\xFC007"
+    402100: "\xD7\xFE\xD7\xFC007 1"
+    402102: "\xD7\xFE\xD7\xFC008"
+    402104: "\xD7\xFE\xD7\xFC008 1"
+    402106: "\xD7\xFE\xD7\xFC009"
+    402108: "\xD7\xFE\xD7\xFC009 1"
+    402110: "\xD7\xFE\xD7\xFC010"
+    402112: "\xD7\xFE\xD7\xFC010 1"
+    402114: "\xD7\xFE\xD7\xFC011"
+    402116: "\xD7\xFE\xD7\xFC011 1"
+    402118: "\xD7\xFE\xD7\xFC012"
+    402120: "\xD7\xFE\xD7\xFC012 1"
+    402122: "\xD7\xFE\xD7\xFC013"
+    402124: "\xD7\xFE\xD7\xFC013 1"
+    402126: "\xD7\xFE\xD7\xFC014"
+    402128: "\xD7\xFE\xD7\xFC014 1"
+    402130: "\xD7\xFE\xD7\xFC015"
+    402132: "\xD7\xFE\xD7\xFC015 1"
+    402134: "\xD7\xFE\xD7\xFC016"
+    402136: "\xD7\xFE\xD7\xFC016 1"
+    402138: "\xD7\xFE\xD7\xFC017"
+    402140: "\xD7\xFE\xD7\xFC017 1"
+    402142: "\xD7\xFE\xD7\xFC018"
+    2100000: 'Material #28'
+    2100002: 'Material #26'
+    2100004: 'Material #27'
+    2100006: 'Material #25'
+    2100008: 'Material #32'
+    2100010: 'Material #33'
+    2100012: 'Material #30'
+    2100014: 'Material #35'
+    2100016: 'Material #29'
+    2100018: 'Material #37'
+    2100020: 'Material #34'
+    2100022: 'Material #36'
+    2100024: 'Material #38'
+    2100026: 'Material #31'
+    2100028: No Name
+    2100030: 'Material #39'
+    2100032: 'Material #41'
+    2100034: 'Material #40'
+    2100036: 'Material #45'
+    2100038: 'Material #44'
+    2100040: 'Material #42'
+    2100042: 'Material #43'
+    2100044: 'Material #46'
+    2100046: 'Material #47'
+    2100048: 'Material #57'
+    2100050: 'Material #60'
+    2100052: 'Material #61'
+    2100054: 'Material #62'
+    2100056: 'Material #63'
+    2100058: 'Material #64'
+    2100060: 'Material #65'
+    2100062: 'Material #66'
+    2100064: 'Material #67'
+    2100066: 'Material #58'
+    2100068: 'Material #56'
+    2100070: 'Material #55'
+    2100072: 'Material #52'
+    2100074: 'Material #1'
+    2100076: 'Material #53'
+    2100078: 'Material #54'
+    2100080: 'Material #59'
+    2300000: Box004
+    2300002: Box005
+    2300004: Box005 1
+    2300006: Box007
+    2300008: Box010
+    2300010: Box011
+    2300012: Box012
+    2300014: Box013
+    2300016: Box014
+    2300018: Box015
+    2300020: Box016
+    2300022: Box017
+    2300024: Box018
+    2300026: Box019
+    2300028: Box020
+    2300030: Box021
+    2300032: Box022
+    2300034: Box023
+    2300036: Box024
+    2300038: Box025
+    2300040: Box026
+    2300042: Box027
+    2300044: Box028
+    2300046: Box029
+    2300048: Box030
+    2300050: Box031
+    2300052: Box032
+    2300054: Box033
+    2300056: Box034
+    2300058: Box035
+    2300060: Box036
+    2300062: Box037
+    2300064: Cylinder001
+    2300066: Cylinder002
+    2300068: Cylinder003
+    2300070: Cylinder004
+    2300072: Cylinder005
+    2300074: Cylinder006
+    2300076: Cylinder006 1
+    2300078: Cylinder007
+    2300080: Cylinder007 1
+    2300082: Cylinder008
+    2300084: Cylinder008 1
+    2300086: Cylinder009
+    2300088: Cylinder009 1
+    2300090: Cylinder010
+    2300092: Cylinder010 1
+    2300094: Cylinder011
+    2300096: Cylinder011 1
+    2300098: Cylinder012
+    2300100: Cylinder012 1
+    2300102: Cylinder013
+    2300104: Cylinder014
+    2300106: Cylinder014 1
+    2300108: Cylinder015
+    2300110: Cylinder016
+    2300112: Cylinder017
+    2300114: Cylinder018
+    2300116: Cylinder019
+    2300118: Cylinder020
+    2300120: Cylinder021
+    2300122: Cylinder022
+    2300124: Cylinder023
+    2300126: Cylinder023 1
+    2300128: Cylinder024
+    2300130: Cylinder024 1
+    2300132: Cylinder025
+    2300134: Cylinder025 1
+    2300136: Cylinder026
+    2300138: Cylinder026 1
+    2300140: Cylinder027
+    2300142: Cylinder028
+    2300144: Cylinder029
+    2300146: Cylinder030
+    2300148: Cylinder031
+    2300150: Cylinder032
+    2300152: Cylinder033
+    2300154: Cylinder033 1
+    2300156: Cylinder034
+    2300158: Cylinder034 1
+    2300160: Cylinder039
+    2300162: Cylinder040
+    2300164: Cylinder046
+    2300166: Cylinder047
+    2300168: Cylinder049
+    2300170: Cylinder050
+    2300172: Cylinder051
+    2300174: Cylinder052
+    2300176: Cylinder053
+    2300178: Cylinder055
+    2300180: Cylinder056
+    2300182: Cylinder057
+    2300184: Cylinder057 1
+    2300186: Cylinder058
+    2300188: Cylinder058 1
+    2300190: Cylinder059
+    2300192: Cylinder059 1
+    2300194: Cylinder060
+    2300196: Cylinder060 1
+    2300198: Cylinder082
+    2300200: Cylinder094
+    2300202: Cylinder095
+    2300204: Cylinder096
+    2300206: Cylinder097
+    2300208: Cylinder098
+    2300210: Cylinder099
+    2300212: Cylinder100
+    2300214: Cylinder101
+    2300216: Cylinder106
+    2300218: Cylinder107
+    2300220: Cylinder108
+    2300222: Cylinder109
+    2300224: Cylinder110
+    2300226: Cylinder111
+    2300228: Cylinder112
+    2300230: Cylinder113
+    2300232: Cylinder114
+    2300234: Cylinder115
+    2300236: Cylinder116
+    2300238: Cylinder117
+    2300240: Cylinder125
+    2300242: Cylinder126
+    2300244: Cylinder127
+    2300246: Cylinder128
+    2300248: Gengon001
+    2300250: Gengon002
+    2300252: Gengon003
+    2300254: Gengon004
+    2300256: Gengon005
+    2300258: Gengon006
+    2300260: Gengon007
+    2300262: Gengon008
+    2300264: Gengon026
+    2300266: Gengon028
+    2300268: Gengon029
+    2300270: Gengon030
+    2300272: Gengon031
+    2300274: Gengon040
+    2300276: Gengon041
+    2300278: Gengon042
+    2300280: Gengon043
+    2300282: Gengon044
+    2300284: Gengon045
+    2300286: Gengon046
+    2300288: Gengon047
+    2300290: Gengon048
+    2300292: Gengon049
+    2300294: Gengon050
+    2300296: Helix001
+    2300298: Helix002
+    2300300: Helix003
+    2300302: Line003
+    2300304: Line004
+    2300306: Line005
+    2300308: Line006
+    2300310: Line007
+    2300312: Line008
+    2300314: Line009
+    2300316: Line010
+    2300318: Line011
+    2300320: Line012
+    2300322: Line013
+    2300324: Line014
+    2300326: Line015
+    2300328: Line016
+    2300330: Line017
+    2300332: Line018
+    2300334: Line019
+    2300336: Line020
+    2300338: Line021
+    2300340: Line022
+    2300342: Line024
+    2300344: Line026
+    2300346: Line027
+    2300348: Line028
+    2300350: Line1069
+    2300352: Line1070
+    2300354: Line1071
+    2300356: Line1072
+    2300358: Line1073
+    2300360: Line1074
+    2300362: Line1075
+    2300364: Line1076
+    2300366: Line1077
+    2300368: Line1078
+    2300370: Line1079
+    2300372: Line1080
+    2300374: Line1081
+    2300376: Line1082
+    2300378: Line1083
+    2300380: Line1084
+    2300382: Line1085
+    2300384: Line1086
+    2300386: Line1087
+    2300388: Line1088
+    2300390: Line1089
+    2300392: Line1090
+    2300394: Line1091
+    2300396: Line1092
+    2300398: Line1093
+    2300400: Line1094
+    2300402: Line1095
+    2300404: Line1096
+    2300406: Line1097
+    2300408: Line1098
+    2300410: Line1099
+    2300412: Line1100
+    2300414: Line1101
+    2300416: Line1102
+    2300418: Line1103
+    2300420: Line1104
+    2300422: Line1105
+    2300424: Line1106
+    2300426: Line1107
+    2300428: Line1108
+    2300430: Line1109
+    2300432: Line1110
+    2300434: Line1111
+    2300436: Line1112
+    2300438: Line1113
+    2300440: Line1114
+    2300442: Line1115
+    2300444: Line1116
+    2300446: Line1117
+    2300448: Line1118
+    2300450: Line1119
+    2300452: Line1120
+    2300454: Line1121
+    2300456: Line1122
+    2300458: Line1123
+    2300460: Line1124
+    2300462: Line1125
+    2300464: Line1126
+    2300466: Line1127
+    2300468: Line1128
+    2300470: Line1129
+    2300472: Line1130
+    2300474: Line1131
+    2300476: Line1132
+    2300478: Line1133
+    2300480: Line1134
+    2300482: Line1135
+    2300484: Line1136
+    2300486: Line1137
+    2300488: Line1138
+    2300490: Line1139
+    2300492: Line1140
+    2300494: Line1141
+    2300496: Line1142
+    2300498: Line1143
+    2300500: Line1144
+    2300502: Line1145
+    2300504: Line1146
+    2300506: Line1147
+    2300508: Line1148
+    2300510: Line1149
+    2300512: Line1150
+    2300514: Line1151
+    2300516: Line1152
+    2300518: Line1153
+    2300520: Line1154
+    2300522: Line1155
+    2300524: Line1156
+    2300526: Line1157
+    2300528: Line1158
+    2300530: Line1159
+    2300532: Line1160
+    2300534: Line1161
+    2300536: Line1162
+    2300538: Line1163
+    2300540: Line1164
+    2300542: Line1165
+    2300544: Line1166
+    2300546: Line1167
+    2300548: Line1168
+    2300550: Line1169
+    2300552: Line1170
+    2300554: Line1171
+    2300556: Line1172
+    2300558: Line1173
+    2300560: Line1174
+    2300562: Line1175
+    2300564: Line1176
+    2300566: Line1177
+    2300568: Line1178
+    2300570: Line1179
+    2300572: Line1180
+    2300574: Line1181
+    2300576: Line1182
+    2300578: Line1183
+    2300580: Line1184
+    2300582: Line1185
+    2300584: Line1186
+    2300586: Line1187
+    2300588: Line1188
+    2300590: Line1189
+    2300592: Line1190
+    2300594: Line1191
+    2300596: Line1192
+    2300598: Line1193
+    2300600: Line1194
+    2300602: Line1195
+    2300604: Line1196
+    2300606: Line1197
+    2300608: Line1198
+    2300610: Line1199
+    2300612: Line1200
+    2300614: Line1201
+    2300616: Line1202
+    2300618: Line1203
+    2300620: Line1204
+    2300622: Line1205
+    2300624: Line1206
+    2300626: Line1207
+    2300628: Line1208
+    2300630: Line1209
+    2300632: Line1210
+    2300634: Line1211
+    2300636: Line1212
+    2300638: Line1213
+    2300640: Line1214
+    2300642: Line1215
+    2300644: Line1216
+    2300646: Line1217
+    2300648: Line1218
+    2300650: Line1219
+    2300652: Line1220
+    2300654: Line1221
+    2300656: Line1222
+    2300658: Line1223
+    2300660: Line1224
+    2300662: Line1225
+    2300664: Line1226
+    2300666: Line1227
+    2300668: Line1228
+    2300670: Line1229
+    2300672: Line1230
+    2300674: Line1231
+    2300676: Line1232
+    2300678: Line1233
+    2300680: Line1234
+    2300682: Line1235
+    2300684: Line1236
+    2300686: Line1237
+    2300688: Line1238
+    2300690: Line1239
+    2300692: Line1240
+    2300694: Line1241
+    2300696: Line1242
+    2300698: Line1243
+    2300700: Line1244
+    2300702: Line1245
+    2300704: Line1246
+    2300706: Line1247
+    2300708: Line1248
+    2300710: Line1249
+    2300712: Line1250
+    2300714: Line1251
+    2300716: Line1252
+    2300718: Line1253
+    2300720: Line1254
+    2300722: Line1255
+    2300724: Line1256
+    2300726: Line1257
+    2300728: Line1258
+    2300730: Line1259
+    2300732: Line1260
+    2300734: Line1261
+    2300736: Line1262
+    2300738: Line1263
+    2300740: Line1264
+    2300742: Line1265
+    2300744: Line1266
+    2300746: Line1267
+    2300748: Line1268
+    2300750: Line1269
+    2300752: Line1270
+    2300754: Line1271
+    2300756: Line1272
+    2300758: Line1273
+    2300760: Line1274
+    2300762: Line1275
+    2300764: Line1276
+    2300766: Line1277
+    2300768: Line1278
+    2300770: Line1279
+    2300772: Line1280
+    2300774: Line1281
+    2300776: Line1282
+    2300778: Line1283
+    2300780: Line1284
+    2300782: Line1285
+    2300784: Line1286
+    2300786: Line1287
+    2300788: Line1288
+    2300790: Line1289
+    2300792: Line1290
+    2300794: Line1291
+    2300796: Line1292
+    2300798: Line1293
+    2300800: Line1294
+    2300802: Line1295
+    2300804: Line1296
+    2300806: Line1297
+    2300808: Line1298
+    2300810: Line1299
+    2300812: Line1300
+    2300814: Line1301
+    2300816: Line1302
+    2300818: Line1303
+    2300820: Line1304
+    2300822: Line1305
+    2300824: Line1306
+    2300826: Line1307
+    2300828: Line1308
+    2300830: Line1309
+    2300832: Line1310
+    2300834: Line1311
+    2300836: Line1312
+    2300838: Line1313
+    2300840: Line1314
+    2300842: Line1315
+    2300844: Line1316
+    2300846: Line1317
+    2300848: Line1318
+    2300850: Line1319
+    2300852: Line1320
+    2300854: Line1321
+    2300856: Line1322
+    2300858: Line1323
+    2300860: Line1324
+    2300862: Line1325
+    2300864: Line1326
+    2300866: Line1327
+    2300868: Line1328
+    2300870: Line1329
+    2300872: Line1330
+    2300874: Line1331
+    2300876: Line1332
+    2300878: Line1333
+    2300880: Line1334
+    2300882: Line1335
+    2300884: Line1336
+    2300886: Line1337
+    2300888: Line1338
+    2300890: Line1339
+    2300892: Line1340
+    2300894: Line1341
+    2300896: Line1342
+    2300898: Line1343
+    2300900: Line1344
+    2300902: Line1345
+    2300904: Line1346
+    2300906: Line1347
+    2300908: Line1348
+    2300910: Line1349
+    2300912: Line1350
+    2300914: Line1351
+    2300916: Line1352
+    2300918: Line1353
+    2300920: Line1354
+    2300922: Line1355
+    2300924: Line1356
+    2300926: Line1357
+    2300928: Line1358
+    2300930: Line1359
+    2300932: Line1360
+    2300934: Line1361
+    2300936: Line1362
+    2300938: Line1363
+    2300940: Line1364
+    2300942: Line1365
+    2300944: Line1366
+    2300946: Line1367
+    2300948: Line1368
+    2300950: Line1369
+    2300952: Line1370
+    2300954: Line1371
+    2300956: Line1372
+    2300958: Line1373
+    2300960: Line1374
+    2300962: Line1375
+    2300964: Line1376
+    2300966: Line1377
+    2300968: Line1378
+    2300970: Line1379
+    2300972: Line1380
+    2300974: Line1381
+    2300976: Line1382
+    2300978: Line1383
+    2300980: Line1384
+    2300982: Line1385
+    2300984: Line1386
+    2300986: Line1387
+    2300988: Line1388
+    2300990: Line1389
+    2300992: Line1390
+    2300994: Line1391
+    2300996: Line1392
+    2300998: Line1393
+    2301000: Line1394
+    2301002: Line1395
+    2301004: Line1396
+    2301006: Line1397
+    2301008: Line1398
+    2301010: Line1399
+    2301012: Line1400
+    2301014: Line1401
+    2301016: Line1402
+    2301018: Line1403
+    2301020: Line1404
+    2301022: Line1405
+    2301024: Line1406
+    2301026: Line1407
+    2301028: Line1408
+    2301030: Line1409
+    2301032: Line1410
+    2301034: Line1411
+    2301036: Line1412
+    2301038: Line1413
+    2301040: Line1414
+    2301042: Line1415
+    2301044: Line1416
+    2301046: Line1417
+    2301048: Line1418
+    2301050: Line1419
+    2301052: Line1420
+    2301054: Line1421
+    2301056: Line1422
+    2301058: Line1423
+    2301060: Line1424
+    2301062: Line1425
+    2301064: Line1426
+    2301066: Line1427
+    2301068: Line1428
+    2301070: Line1429
+    2301072: Line1430
+    2301074: Line1431
+    2301076: Line1432
+    2301078: Line1433
+    2301080: Line1434
+    2301082: Line1435
+    2301084: Line1436
+    2301086: Line1437
+    2301088: Line1438
+    2301090: Line1439
+    2301092: Line1440
+    2301094: Line1441
+    2301096: Line1442
+    2301098: Line1443
+    2301100: Line1444
+    2301102: Line1445
+    2301104: Line1446
+    2301106: Line1447
+    2301108: Line1448
+    2301110: Line1449
+    2301112: Line1450
+    2301114: Line1451
+    2301116: Line1452
+    2301118: Line1459
+    2301120: Line1473
+    2301122: Line1474
+    2301124: Line1475
+    2301126: Line1476
+    2301128: Line1484
+    2301130: Line1485
+    2301132: Line1507
+    2301134: Line1508
+    2301136: Line1509
+    2301138: Line1510
+    2301140: Line1511
+    2301142: Line1512
+    2301144: Object001
+    2301146: Object003
+    2301148: Object004
+    2301150: Object005
+    2301152: Object006
+    2301154: Object006 1
+    2301156: Object007
+    2301158: Object008
+    2301160: Object009
+    2301162: Object010
+    2301164: Object011
+    2301166: Object012
+    2301168: Object013
+    2301170: Object015
+    2301172: Object016
+    2301174: Object019
+    2301176: Object020
+    2301178: Object021
+    2301180: Object022
+    2301182: Object023
+    2301184: Object024
+    2301186: Object025
+    2301188: Object026
+    2301190: Object027
+    2301192: Plane002
+    2301194: Plane004
+    2301196: Plane005
+    2301198: Plane006
+    2301200: Plane007
+    2301202: Plane008
+    2301204: Plane009
+    2301206: Plane010
+    2301208: Plane011
+    2301210: Plane012
+    2301212: Plane013
+    2301214: Plane014
+    2301216: Plane015
+    2301218: Plane016
+    2301220: Plane017
+    2301222: Plane018
+    2301224: Plane047
+    2301226: Plane055
+    2301228: Plane056
+    2301230: Plane057
+    2301232: Plane058
+    2301234: Plane064
+    2301236: Plane065
+    2301238: Plane066
+    2301240: Plane067
+    2301242: Plane068
+    2301244: Plane069
+    2301246: Plane070
+    2301248: Plane071
+    2301250: Plane072
+    2301252: Plane079
+    2301254: Plane080
+    2301256: Plane081
+    2301258: Plane082
+    2301260: Plane083
+    2301262: Plane084
+    2301264: Plane085
+    2301266: Plane086
+    2301268: Plane087
+    2301270: Plane088
+    2301272: Plane089
+    2301274: Plane090
+    2301276: Plane091
+    2301278: Plane092
+    2301280: Plane093
+    2301282: Plane094
+    2301284: Plane095
+    2301286: Plane096
+    2301288: Plane097
+    2301290: Plane098
+    2301292: Plane099
+    2301294: Plane100
+    2301296: Plane101
+    2301298: Plane102
+    2301300: Plane103
+    2301302: Plane104
+    2301304: Plane105
+    2301306: Plane106
+    2301308: Plane107
+    2301310: Plane108
+    2301312: Plane109
+    2301314: Plane110
+    2301316: Plane111
+    2301318: Plane112
+    2301320: Plane113
+    2301322: Plane114
+    2301324: Plane115
+    2301326: Plane116
+    2301328: Plane117
+    2301330: Plane118
+    2301332: Plane119
+    2301334: Plane120
+    2301336: Plane121
+    2301338: Plane122
+    2301340: Plane123
+    2301342: Sphere001
+    2301344: Text005
+    2301346: Torus001
+    2301348: Torus004
+    2301350: Torus005
+    2301352: Torus006
+    2301354: Tube001
+    2301356: Tube005
+    2301358: Tube006
+    2301360: Tube007
+    2301362: Tube008
+    2301364: Tube009
+    2301366: Tube010
+    2301368: Tube011
+    2301370: Tube012
+    2301372: Tube013
+    2301374: Tube014
+    2301376: Tube015
+    2301378: Tube016
+    2301380: Tube017
+    2301382: Tube035
+    2301384: Tube037
+    2301386: Tube038
+    3300000: Box004
+    3300002: Box005
+    3300004: Box005 1
+    3300006: Box007
+    3300008: Box010
+    3300010: Box011
+    3300012: Box012
+    3300014: Box013
+    3300016: Box014
+    3300018: Box015
+    3300020: Box016
+    3300022: Box017
+    3300024: Box018
+    3300026: Box019
+    3300028: Box020
+    3300030: Box021
+    3300032: Box022
+    3300034: Box023
+    3300036: Box024
+    3300038: Box025
+    3300040: Box026
+    3300042: Box027
+    3300044: Box028
+    3300046: Box029
+    3300048: Box030
+    3300050: Box031
+    3300052: Box032
+    3300054: Box033
+    3300056: Box034
+    3300058: Box035
+    3300060: Box036
+    3300062: Box037
+    3300064: Cylinder001
+    3300066: Cylinder002
+    3300068: Cylinder003
+    3300070: Cylinder004
+    3300072: Cylinder005
+    3300074: Cylinder006
+    3300076: Cylinder006 1
+    3300078: Cylinder007
+    3300080: Cylinder007 1
+    3300082: Cylinder008
+    3300084: Cylinder008 1
+    3300086: Cylinder009
+    3300088: Cylinder009 1
+    3300090: Cylinder010
+    3300092: Cylinder010 1
+    3300094: Cylinder011
+    3300096: Cylinder011 1
+    3300098: Cylinder012
+    3300100: Cylinder012 1
+    3300102: Cylinder013
+    3300104: Cylinder014
+    3300106: Cylinder014 1
+    3300108: Cylinder015
+    3300110: Cylinder016
+    3300112: Cylinder017
+    3300114: Cylinder018
+    3300116: Cylinder019
+    3300118: Cylinder020
+    3300120: Cylinder021
+    3300122: Cylinder022
+    3300124: Cylinder023
+    3300126: Cylinder023 1
+    3300128: Cylinder024
+    3300130: Cylinder024 1
+    3300132: Cylinder025
+    3300134: Cylinder025 1
+    3300136: Cylinder026
+    3300138: Cylinder026 1
+    3300140: Cylinder027
+    3300142: Cylinder028
+    3300144: Cylinder029
+    3300146: Cylinder030
+    3300148: Cylinder031
+    3300150: Cylinder032
+    3300152: Cylinder033
+    3300154: Cylinder033 1
+    3300156: Cylinder034
+    3300158: Cylinder034 1
+    3300160: Cylinder039
+    3300162: Cylinder040
+    3300164: Cylinder046
+    3300166: Cylinder047
+    3300168: Cylinder049
+    3300170: Cylinder050
+    3300172: Cylinder051
+    3300174: Cylinder052
+    3300176: Cylinder053
+    3300178: Cylinder055
+    3300180: Cylinder056
+    3300182: Cylinder057
+    3300184: Cylinder057 1
+    3300186: Cylinder058
+    3300188: Cylinder058 1
+    3300190: Cylinder059
+    3300192: Cylinder059 1
+    3300194: Cylinder060
+    3300196: Cylinder060 1
+    3300198: Cylinder082
+    3300200: Cylinder094
+    3300202: Cylinder095
+    3300204: Cylinder096
+    3300206: Cylinder097
+    3300208: Cylinder098
+    3300210: Cylinder099
+    3300212: Cylinder100
+    3300214: Cylinder101
+    3300216: Cylinder106
+    3300218: Cylinder107
+    3300220: Cylinder108
+    3300222: Cylinder109
+    3300224: Cylinder110
+    3300226: Cylinder111
+    3300228: Cylinder112
+    3300230: Cylinder113
+    3300232: Cylinder114
+    3300234: Cylinder115
+    3300236: Cylinder116
+    3300238: Cylinder117
+    3300240: Cylinder125
+    3300242: Cylinder126
+    3300244: Cylinder127
+    3300246: Cylinder128
+    3300248: Gengon001
+    3300250: Gengon002
+    3300252: Gengon003
+    3300254: Gengon004
+    3300256: Gengon005
+    3300258: Gengon006
+    3300260: Gengon007
+    3300262: Gengon008
+    3300264: Gengon026
+    3300266: Gengon028
+    3300268: Gengon029
+    3300270: Gengon030
+    3300272: Gengon031
+    3300274: Gengon040
+    3300276: Gengon041
+    3300278: Gengon042
+    3300280: Gengon043
+    3300282: Gengon044
+    3300284: Gengon045
+    3300286: Gengon046
+    3300288: Gengon047
+    3300290: Gengon048
+    3300292: Gengon049
+    3300294: Gengon050
+    3300296: Helix001
+    3300298: Helix002
+    3300300: Helix003
+    3300302: Line003
+    3300304: Line004
+    3300306: Line005
+    3300308: Line006
+    3300310: Line007
+    3300312: Line008
+    3300314: Line009
+    3300316: Line010
+    3300318: Line011
+    3300320: Line012
+    3300322: Line013
+    3300324: Line014
+    3300326: Line015
+    3300328: Line016
+    3300330: Line017
+    3300332: Line018
+    3300334: Line019
+    3300336: Line020
+    3300338: Line021
+    3300340: Line022
+    3300342: Line024
+    3300344: Line026
+    3300346: Line027
+    3300348: Line028
+    3300350: Line1069
+    3300352: Line1070
+    3300354: Line1071
+    3300356: Line1072
+    3300358: Line1073
+    3300360: Line1074
+    3300362: Line1075
+    3300364: Line1076
+    3300366: Line1077
+    3300368: Line1078
+    3300370: Line1079
+    3300372: Line1080
+    3300374: Line1081
+    3300376: Line1082
+    3300378: Line1083
+    3300380: Line1084
+    3300382: Line1085
+    3300384: Line1086
+    3300386: Line1087
+    3300388: Line1088
+    3300390: Line1089
+    3300392: Line1090
+    3300394: Line1091
+    3300396: Line1092
+    3300398: Line1093
+    3300400: Line1094
+    3300402: Line1095
+    3300404: Line1096
+    3300406: Line1097
+    3300408: Line1098
+    3300410: Line1099
+    3300412: Line1100
+    3300414: Line1101
+    3300416: Line1102
+    3300418: Line1103
+    3300420: Line1104
+    3300422: Line1105
+    3300424: Line1106
+    3300426: Line1107
+    3300428: Line1108
+    3300430: Line1109
+    3300432: Line1110
+    3300434: Line1111
+    3300436: Line1112
+    3300438: Line1113
+    3300440: Line1114
+    3300442: Line1115
+    3300444: Line1116
+    3300446: Line1117
+    3300448: Line1118
+    3300450: Line1119
+    3300452: Line1120
+    3300454: Line1121
+    3300456: Line1122
+    3300458: Line1123
+    3300460: Line1124
+    3300462: Line1125
+    3300464: Line1126
+    3300466: Line1127
+    3300468: Line1128
+    3300470: Line1129
+    3300472: Line1130
+    3300474: Line1131
+    3300476: Line1132
+    3300478: Line1133
+    3300480: Line1134
+    3300482: Line1135
+    3300484: Line1136
+    3300486: Line1137
+    3300488: Line1138
+    3300490: Line1139
+    3300492: Line1140
+    3300494: Line1141
+    3300496: Line1142
+    3300498: Line1143
+    3300500: Line1144
+    3300502: Line1145
+    3300504: Line1146
+    3300506: Line1147
+    3300508: Line1148
+    3300510: Line1149
+    3300512: Line1150
+    3300514: Line1151
+    3300516: Line1152
+    3300518: Line1153
+    3300520: Line1154
+    3300522: Line1155
+    3300524: Line1156
+    3300526: Line1157
+    3300528: Line1158
+    3300530: Line1159
+    3300532: Line1160
+    3300534: Line1161
+    3300536: Line1162
+    3300538: Line1163
+    3300540: Line1164
+    3300542: Line1165
+    3300544: Line1166
+    3300546: Line1167
+    3300548: Line1168
+    3300550: Line1169
+    3300552: Line1170
+    3300554: Line1171
+    3300556: Line1172
+    3300558: Line1173
+    3300560: Line1174
+    3300562: Line1175
+    3300564: Line1176
+    3300566: Line1177
+    3300568: Line1178
+    3300570: Line1179
+    3300572: Line1180
+    3300574: Line1181
+    3300576: Line1182
+    3300578: Line1183
+    3300580: Line1184
+    3300582: Line1185
+    3300584: Line1186
+    3300586: Line1187
+    3300588: Line1188
+    3300590: Line1189
+    3300592: Line1190
+    3300594: Line1191
+    3300596: Line1192
+    3300598: Line1193
+    3300600: Line1194
+    3300602: Line1195
+    3300604: Line1196
+    3300606: Line1197
+    3300608: Line1198
+    3300610: Line1199
+    3300612: Line1200
+    3300614: Line1201
+    3300616: Line1202
+    3300618: Line1203
+    3300620: Line1204
+    3300622: Line1205
+    3300624: Line1206
+    3300626: Line1207
+    3300628: Line1208
+    3300630: Line1209
+    3300632: Line1210
+    3300634: Line1211
+    3300636: Line1212
+    3300638: Line1213
+    3300640: Line1214
+    3300642: Line1215
+    3300644: Line1216
+    3300646: Line1217
+    3300648: Line1218
+    3300650: Line1219
+    3300652: Line1220
+    3300654: Line1221
+    3300656: Line1222
+    3300658: Line1223
+    3300660: Line1224
+    3300662: Line1225
+    3300664: Line1226
+    3300666: Line1227
+    3300668: Line1228
+    3300670: Line1229
+    3300672: Line1230
+    3300674: Line1231
+    3300676: Line1232
+    3300678: Line1233
+    3300680: Line1234
+    3300682: Line1235
+    3300684: Line1236
+    3300686: Line1237
+    3300688: Line1238
+    3300690: Line1239
+    3300692: Line1240
+    3300694: Line1241
+    3300696: Line1242
+    3300698: Line1243
+    3300700: Line1244
+    3300702: Line1245
+    3300704: Line1246
+    3300706: Line1247
+    3300708: Line1248
+    3300710: Line1249
+    3300712: Line1250
+    3300714: Line1251
+    3300716: Line1252
+    3300718: Line1253
+    3300720: Line1254
+    3300722: Line1255
+    3300724: Line1256
+    3300726: Line1257
+    3300728: Line1258
+    3300730: Line1259
+    3300732: Line1260
+    3300734: Line1261
+    3300736: Line1262
+    3300738: Line1263
+    3300740: Line1264
+    3300742: Line1265
+    3300744: Line1266
+    3300746: Line1267
+    3300748: Line1268
+    3300750: Line1269
+    3300752: Line1270
+    3300754: Line1271
+    3300756: Line1272
+    3300758: Line1273
+    3300760: Line1274
+    3300762: Line1275
+    3300764: Line1276
+    3300766: Line1277
+    3300768: Line1278
+    3300770: Line1279
+    3300772: Line1280
+    3300774: Line1281
+    3300776: Line1282
+    3300778: Line1283
+    3300780: Line1284
+    3300782: Line1285
+    3300784: Line1286
+    3300786: Line1287
+    3300788: Line1288
+    3300790: Line1289
+    3300792: Line1290
+    3300794: Line1291
+    3300796: Line1292
+    3300798: Line1293
+    3300800: Line1294
+    3300802: Line1295
+    3300804: Line1296
+    3300806: Line1297
+    3300808: Line1298
+    3300810: Line1299
+    3300812: Line1300
+    3300814: Line1301
+    3300816: Line1302
+    3300818: Line1303
+    3300820: Line1304
+    3300822: Line1305
+    3300824: Line1306
+    3300826: Line1307
+    3300828: Line1308
+    3300830: Line1309
+    3300832: Line1310
+    3300834: Line1311
+    3300836: Line1312
+    3300838: Line1313
+    3300840: Line1314
+    3300842: Line1315
+    3300844: Line1316
+    3300846: Line1317
+    3300848: Line1318
+    3300850: Line1319
+    3300852: Line1320
+    3300854: Line1321
+    3300856: Line1322
+    3300858: Line1323
+    3300860: Line1324
+    3300862: Line1325
+    3300864: Line1326
+    3300866: Line1327
+    3300868: Line1328
+    3300870: Line1329
+    3300872: Line1330
+    3300874: Line1331
+    3300876: Line1332
+    3300878: Line1333
+    3300880: Line1334
+    3300882: Line1335
+    3300884: Line1336
+    3300886: Line1337
+    3300888: Line1338
+    3300890: Line1339
+    3300892: Line1340
+    3300894: Line1341
+    3300896: Line1342
+    3300898: Line1343
+    3300900: Line1344
+    3300902: Line1345
+    3300904: Line1346
+    3300906: Line1347
+    3300908: Line1348
+    3300910: Line1349
+    3300912: Line1350
+    3300914: Line1351
+    3300916: Line1352
+    3300918: Line1353
+    3300920: Line1354
+    3300922: Line1355
+    3300924: Line1356
+    3300926: Line1357
+    3300928: Line1358
+    3300930: Line1359
+    3300932: Line1360
+    3300934: Line1361
+    3300936: Line1362
+    3300938: Line1363
+    3300940: Line1364
+    3300942: Line1365
+    3300944: Line1366
+    3300946: Line1367
+    3300948: Line1368
+    3300950: Line1369
+    3300952: Line1370
+    3300954: Line1371
+    3300956: Line1372
+    3300958: Line1373
+    3300960: Line1374
+    3300962: Line1375
+    3300964: Line1376
+    3300966: Line1377
+    3300968: Line1378
+    3300970: Line1379
+    3300972: Line1380
+    3300974: Line1381
+    3300976: Line1382
+    3300978: Line1383
+    3300980: Line1384
+    3300982: Line1385
+    3300984: Line1386
+    3300986: Line1387
+    3300988: Line1388
+    3300990: Line1389
+    3300992: Line1390
+    3300994: Line1391
+    3300996: Line1392
+    3300998: Line1393
+    3301000: Line1394
+    3301002: Line1395
+    3301004: Line1396
+    3301006: Line1397
+    3301008: Line1398
+    3301010: Line1399
+    3301012: Line1400
+    3301014: Line1401
+    3301016: Line1402
+    3301018: Line1403
+    3301020: Line1404
+    3301022: Line1405
+    3301024: Line1406
+    3301026: Line1407
+    3301028: Line1408
+    3301030: Line1409
+    3301032: Line1410
+    3301034: Line1411
+    3301036: Line1412
+    3301038: Line1413
+    3301040: Line1414
+    3301042: Line1415
+    3301044: Line1416
+    3301046: Line1417
+    3301048: Line1418
+    3301050: Line1419
+    3301052: Line1420
+    3301054: Line1421
+    3301056: Line1422
+    3301058: Line1423
+    3301060: Line1424
+    3301062: Line1425
+    3301064: Line1426
+    3301066: Line1427
+    3301068: Line1428
+    3301070: Line1429
+    3301072: Line1430
+    3301074: Line1431
+    3301076: Line1432
+    3301078: Line1433
+    3301080: Line1434
+    3301082: Line1435
+    3301084: Line1436
+    3301086: Line1437
+    3301088: Line1438
+    3301090: Line1439
+    3301092: Line1440
+    3301094: Line1441
+    3301096: Line1442
+    3301098: Line1443
+    3301100: Line1444
+    3301102: Line1445
+    3301104: Line1446
+    3301106: Line1447
+    3301108: Line1448
+    3301110: Line1449
+    3301112: Line1450
+    3301114: Line1451
+    3301116: Line1452
+    3301118: Line1459
+    3301120: Line1473
+    3301122: Line1474
+    3301124: Line1475
+    3301126: Line1476
+    3301128: Line1484
+    3301130: Line1485
+    3301132: Line1507
+    3301134: Line1508
+    3301136: Line1509
+    3301138: Line1510
+    3301140: Line1511
+    3301142: Line1512
+    3301144: Object001
+    3301146: Object003
+    3301148: Object004
+    3301150: Object005
+    3301152: Object006
+    3301154: Object006 1
+    3301156: Object007
+    3301158: Object008
+    3301160: Object009
+    3301162: Object010
+    3301164: Object011
+    3301166: Object012
+    3301168: Object013
+    3301170: Object015
+    3301172: Object016
+    3301174: Object019
+    3301176: Object020
+    3301178: Object021
+    3301180: Object022
+    3301182: Object023
+    3301184: Object024
+    3301186: Object025
+    3301188: Object026
+    3301190: Object027
+    3301192: Plane002
+    3301194: Plane004
+    3301196: Plane005
+    3301198: Plane006
+    3301200: Plane007
+    3301202: Plane008
+    3301204: Plane009
+    3301206: Plane010
+    3301208: Plane011
+    3301210: Plane012
+    3301212: Plane013
+    3301214: Plane014
+    3301216: Plane015
+    3301218: Plane016
+    3301220: Plane017
+    3301222: Plane018
+    3301224: Plane047
+    3301226: Plane055
+    3301228: Plane056
+    3301230: Plane057
+    3301232: Plane058
+    3301234: Plane064
+    3301236: Plane065
+    3301238: Plane066
+    3301240: Plane067
+    3301242: Plane068
+    3301244: Plane069
+    3301246: Plane070
+    3301248: Plane071
+    3301250: Plane072
+    3301252: Plane079
+    3301254: Plane080
+    3301256: Plane081
+    3301258: Plane082
+    3301260: Plane083
+    3301262: Plane084
+    3301264: Plane085
+    3301266: Plane086
+    3301268: Plane087
+    3301270: Plane088
+    3301272: Plane089
+    3301274: Plane090
+    3301276: Plane091
+    3301278: Plane092
+    3301280: Plane093
+    3301282: Plane094
+    3301284: Plane095
+    3301286: Plane096
+    3301288: Plane097
+    3301290: Plane098
+    3301292: Plane099
+    3301294: Plane100
+    3301296: Plane101
+    3301298: Plane102
+    3301300: Plane103
+    3301302: Plane104
+    3301304: Plane105
+    3301306: Plane106
+    3301308: Plane107
+    3301310: Plane108
+    3301312: Plane109
+    3301314: Plane110
+    3301316: Plane111
+    3301318: Plane112
+    3301320: Plane113
+    3301322: Plane114
+    3301324: Plane115
+    3301326: Plane116
+    3301328: Plane117
+    3301330: Plane118
+    3301332: Plane119
+    3301334: Plane120
+    3301336: Plane121
+    3301338: Plane122
+    3301340: Plane123
+    3301342: Sphere001
+    3301344: Text005
+    3301346: Torus001
+    3301348: Torus004
+    3301350: Torus005
+    3301352: Torus006
+    3301354: Tube001
+    3301356: Tube005
+    3301358: Tube006
+    3301360: Tube007
+    3301362: Tube008
+    3301364: Tube009
+    3301366: Tube010
+    3301368: Tube011
+    3301370: Tube012
+    3301372: Tube013
+    3301374: Tube014
+    3301376: Tube015
+    3301378: Tube016
+    3301380: Tube017
+    3301382: Tube035
+    3301384: Tube037
+    3301386: Tube038
+    4300000: Plane010
+    4300002: Object001
+    4300004: Plane007
+    4300006: Plane006
+    4300008: Box017
+    4300010: Object026
+    4300012: Plane009
+    4300014: Plane071
+    4300016: Plane072
+    4300018: Object003
+    4300020: Plane015
+    4300022: Object005
+    4300024: Plane011
+    4300026: Box004
+    4300028: Plane017
+    4300030: Box037
+    4300032: Plane014
+    4300034: Plane018
+    4300036: Box036
+    4300038: Plane008
+    4300040: Cylinder106
+    4300042: Plane120
+    4300044: Plane002
+    4300046: Plane016
+    4300048: Plane005
+    4300050: Box020
+    4300052: Box021
+    4300054: Box034
+    4300056: Plane012
+    4300058: Box024
+    4300060: Object004
+    4300062: Box031
+    4300064: Box035
+    4300066: Box018
+    4300068: Object027
+    4300070: Box033
+    4300072: Plane121
+    4300074: Plane123
+    4300076: Box026
+    4300078: Box023
+    4300080: Box022
+    4300082: Box025
+    4300084: Box030
+    4300086: Box028
+    4300088: Cylinder128
+    4300090: Box032
+    4300092: Plane013
+    4300094: Plane004
+    4300096: Cylinder001
+    4300098: Box029
+    4300100: Box027
+    4300102: Plane122
+    4300104: Box019
+    4300106: Box010
+    4300108: Cylinder039
+    4300110: Cylinder040
+    4300112: Object007
+    4300114: Cylinder028
+    4300116: Cylinder027
+    4300118: Cylinder026
+    4300120: Cylinder024
+    4300122: Cylinder025
+    4300124: Helix001
+    4300126: Cylinder023
+    4300128: Cylinder030
+    4300130: Cylinder032
+    4300132: Cylinder029
+    4300134: Cylinder031
+    4300136: Helix002
+    4300138: Cylinder006
+    4300140: Object006
+    4300142: Torus001
+    4300144: Plane055
+    4300146: Torus005
+    4300148: Plane056
+    4300150: Line1237
+    4300152: Line1236
+    4300154: Line1232
+    4300156: Line1238
+    4300158: Tube008
+    4300160: Tube006
+    4300162: Gengon002
+    4300164: Tube009
+    4300166: Tube007
+    4300168: Gengon001
+    4300170: Box005
+    4300172: Box005
+    4300174: Tube012
+    4300176: Gengon003
+    4300178: Tube010
+    4300180: Gengon005
+    4300182: Cylinder056
+    4300184: Gengon029
+    4300186: Line1432
+    4300188: Line1436
+    4300190: Line1425
+    4300192: Line1444
+    4300194: Line1424
+    4300196: Line1435
+    4300198: Gengon030
+    4300200: Cylinder052
+    4300202: Line1446
+    4300204: Cylinder053
+    4300206: Line1445
+    4300208: Line1447
+    4300210: Line1212
+    4300212: Line1211
+    4300214: Line1157
+    4300216: Line1185
+    4300218: Line1069
+    4300220: Line1070
+    4300222: Line1172
+    4300224: Line1173
+    4300226: Line1156
+    4300228: Line1194
+    4300230: Line1208
+    4300232: Line1186
+    4300234: Line1183
+    4300236: Line1158
+    4300238: Line1277
+    4300240: Line1287
+    4300242: Line1254
+    4300244: Line1262
+    4300246: Line1272
+    4300248: Line1274
+    4300250: Line1279
+    4300252: Line1271
+    4300254: Line1285
+    4300256: Line1291
+    4300258: Line1303
+    4300260: Line1304
+    4300262: Line1278
+    4300264: Line1286
+    4300266: Line1253
+    4300268: Line1333
+    4300270: Line1336
+    4300272: Line1313
+    4300274: Line1319
+    4300276: Line1308
+    4300278: Line1317
+    4300280: Line1315
+    4300282: Line1331
+    4300284: Line1335
+    4300286: Line1321
+    4300288: Line1338
+    4300290: Line1311
+    4300292: Line1318
+    4300294: Line1309
+    4300296: Line1312
+    4300298: Line1305
+    4300300: Line1326
+    4300302: Line1323
+    4300304: Line1324
+    4300306: Line1316
+    4300308: Line1310
+    4300310: Line1314
+    4300312: Line1330
+    4300314: Line1332
+    4300316: Line1329
+    4300318: Line1334
+    4300320: Line1307
+    4300322: Line1306
+    4300324: Line1328
+    4300326: Line1320
+    4300328: Line1325
+    4300330: Line1410
+    4300332: Line1413
+    4300334: Line1419
+    4300336: Line1415
+    4300338: Line1387
+    4300340: Line1420
+    4300342: Line1405
+    4300344: Line1411
+    4300346: Line1398
+    4300348: Tube014
+    4300350: Tube015
+    4300352: Tube016
+    4300354: Tube013
+    4300356: Gengon007
+    4300358: Gengon006
+    4300360: Cylinder055
+    4300362: Cylinder049
+    4300364: Cylinder060
+    4300366: Line1473
+    4300368: Cylinder047
+    4300370: Object016
+    4300372: Gengon008
+    4300374: Tube017
+    4300376: Cylinder005
+    4300378: Object006
+    4300380: Line1088
+    4300382: Line1098
+    4300384: Line1104
+    4300386: Line1096
+    4300388: Line1112
+    4300390: Line1113
+    4300392: Line1086
+    4300394: Line1116
+    4300396: Line1076
+    4300398: Line1097
+    4300400: Line1099
+    4300402: Line1081
+    4300404: Line1105
+    4300406: Line1087
+    4300408: Line1094
+    4300410: Line1089
+    4300412: Line1091
+    4300414: Line1073
+    4300416: Line1090
+    4300418: Line1095
+    4300420: Line1082
+    4300422: Line1093
+    4300424: Line1155
+    4300426: Line1154
+    4300428: Line1195
+    4300430: Line1193
+    4300432: Line1074
+    4300434: Line1084
+    4300436: Tube038
+    4300438: Line1182
+    4300440: Line1234
+    4300442: Torus004
+    4300444: Object010
+    4300446: Tube011
+    4300448: Cylinder009
+    4300450: Cylinder008
+    4300452: Cylinder007
+    4300454: Line1423
+    4300456: Line1443
+    4300458: Line1441
+    4300460: Line1213
+    4300462: Line1192
+    4300464: Line1190
+    4300466: Line1205
+    4300468: Line1170
+    4300470: Line1210
+    4300472: Line1198
+    4300474: Line1188
+    4300476: Line1204
+    4300478: Line1290
+    4300480: Line1256
+    4300482: Line1284
+    4300484: Line1337
+    4300486: Line1327
+    4300488: Line1388
+    4300490: Line1416
+    4300492: Line1393
+    4300494: Line1403
+    4300496: Line1392
+    4300498: Object011
+    4300500: Cylinder011
+    4300502: Cylinder010
+    4300504: Line1474
+    4300506: Cylinder014
+    4300508: Line1475
+    4300510: Line1476
+    4300512: Cylinder012
+    4300514: Tube005
+    4300516: Line1109
+    4300518: Line1071
+    4300520: Line1078
+    4300522: Line1083
+    4300524: Line1107
+    4300526: Line1077
+    4300528: Cylinder046
+    4300530: Line1121
+    4300532: Line1171
+    4300534: Line1225
+    4300536: Line1220
+    4300538: Line1134
+    4300540: Line1224
+    4300542: Line1233
+    4300544: Line1222
+    4300546: Line1235
+    4300548: Line1221
+    4300550: Line1240
+    4300552: Line1239
+    4300554: Cylinder050
+    4300556: Line1228
+    4300558: Line1227
+    4300560: Line1226
+    4300562: Line1230
+    4300564: Line1223
+    4300566: Object009
+    4300568: Gengon004
+    4300570: Gengon031
+    4300572: Cylinder057
+    4300574: Line1229
+    4300576: Line1160
+    4300578: Line1216
+    4300580: Line1214
+    4300582: Line1127
+    4300584: Cylinder059
+    4300586: Line1169
+    4300588: Line1167
+    4300590: Line1176
+    4300592: Line1162
+    4300594: Line1207
+    4300596: Object013
+    4300598: Line1191
+    4300600: Line1132
+    4300602: Line1165
+    4300604: Sphere001
+    4300606: Line1166
+    4300608: Line1161
+    4300610: Line1201
+    4300612: Line1200
+    4300614: Line1180
+    4300616: Line1131
+    4300618: Line1168
+    4300620: Line1130
+    4300622: Line1196
+    4300624: Line1187
+    4300626: Line1209
+    4300628: Line1122
+    4300630: Line1203
+    4300632: Line1202
+    4300634: Line1179
+    4300636: Line1117
+    4300638: Line1175
+    4300640: Line1164
+    4300642: Line1163
+    4300644: Line1181
+    4300646: Line1184
+    4300648: Line1189
+    4300650: Line1177
+    4300652: Line1178
+    4300654: Line1219
+    4300656: Line1301
+    4300658: Line1302
+    4300660: Line1241
+    4300662: Line1281
+    4300664: Line1265
+    4300666: Line1251
+    4300668: Line1268
+    4300670: Line1266
+    4300672: Line1292
+    4300674: Line1293
+    4300676: Line1297
+    4300678: Line1296
+    4300680: Line1294
+    4300682: Line1264
+    4300684: Line1250
+    4300686: Line1273
+    4300688: Line1288
+    4300690: Line1298
+    4300692: Line1257
+    4300694: Line1282
+    4300696: Line1258
+    4300698: Line1322
+    4300700: Line1218
+    4300702: Line1217
+    4300704: Line1215
+    4300706: Line1159
+    4300708: Line1206
+    4300710: Line1141
+    4300712: Line1137
+    4300714: Line1143
+    4300716: Line1142
+    4300718: Line1140
+    4300720: Line1135
+    4300722: Line1150
+    4300724: Line1136
+    4300726: Line1119
+    4300728: Cylinder058
+    4300730: Object015
+    4300732: Cylinder051
+    4300734: Line1231
+    4300736: Line1120
+    4300738: Object008
+    4300740: Line1199
+    4300742: Line1197
+    4300744: Line1133
+    4300746: Plane047
+    4300748: Line1129
+    4300750: Line1174
+    4300752: Line1118
+    4300754: Line1244
+    4300756: Line1269
+    4300758: Line1252
+    4300760: Line1247
+    4300762: Line1276
+    4300764: Line1245
+    4300766: Line1280
+    4300768: Line1260
+    4300770: Line1248
+    4300772: Line1295
+    4300774: Line1300
+    4300776: Line1255
+    4300778: Line1299
+    4300780: Line1246
+    4300782: Line1249
+    4300784: Line1275
+    4300786: Line1270
+    4300788: Line1263
+    4300790: Line1259
+    4300792: Line1128
+    4300794: Line1148
+    4300796: Line1139
+    4300798: Line1138
+    4300800: Line1145
+    4300802: Line1152
+    4300804: Line1124
+    4300806: Line1146
+    4300808: Line1126
+    4300810: Line1151
+    4300812: Line1147
+    4300814: Object012
+    4300816: Line1125
+    4300818: Line1360
+    4300820: Line1390
+    4300822: Line1397
+    4300824: Line1106
+    4300826: Line1368
+    4300828: Line1379
+    4300830: Line1383
+    4300832: Line1370
+    4300834: Line1414
+    4300836: Line1369
+    4300838: Line1357
+    4300840: Line1103
+    4300842: Line1407
+    4300844: Line1417
+    4300846: Line1402
+    4300848: Line1153
+    4300850: Line1431
+    4300852: Line1442
+    4300854: Line1449
+    4300856: Line1452
+    4300858: Line1428
+    4300860: Line1439
+    4300862: Line1440
+    4300864: Line1450
+    4300866: Line1437
+    4300868: Line1426
+    4300870: Line1427
+    4300872: Line1430
+    4300874: Line1451
+    4300876: Line1438
+    4300878: Line1448
+    4300880: Line1341
+    4300882: Line1434
+    4300884: Line1429
+    4300886: Line1433
+    4300888: Line1422
+    4300890: Line1110
+    4300892: Line1361
+    4300894: Line1072
+    4300896: Line1085
+    4300898: Line1101
+    4300900: Line1365
+    4300902: Line1359
+    4300904: Line1149
+    4300906: Line1080
+    4300908: Line1354
+    4300910: Line1378
+    4300912: Line1394
+    4300914: Line1366
+    4300916: Line1114
+    4300918: Line1092
+    4300920: Line1115
+    4300922: Line1409
+    4300924: Line1079
+    4300926: Line1399
+    4300928: Line1412
+    4300930: Line1371
+    4300932: Line1396
+    4300934: Line1376
+    4300936: Line1348
+    4300938: Line1363
+    4300940: Line1102
+    4300942: Line1108
+    4300944: Line1391
+    4300946: Line1362
+    4300948: Line1380
+    4300950: Line1406
+    4300952: Line1100
+    4300954: Line1400
+    4300956: Line1111
+    4300958: Line1421
+    4300960: Line1404
+    4300962: Line1386
+    4300964: Line1375
+    4300966: Line1385
+    4300968: Line1372
+    4300970: Line1075
+    4300972: Line1358
+    4300974: Line1356
+    4300976: Line1355
+    4300978: Line1342
+    4300980: Line1350
+    4300982: Line1349
+    4300984: Line1351
+    4300986: Line1367
+    4300988: Line1347
+    4300990: Line1340
+    4300992: Line1343
+    4300994: Line1339
+    4300996: Line1345
+    4300998: Line1352
+    4301000: Line1353
+    4301002: Line1346
+    4301004: Line1401
+    4301006: Line1344
+    4301008: Line1377
+    4301010: Line1389
+    4301012: Line1382
+    4301014: Line1408
+    4301016: Line1374
+    4301018: Line1381
+    4301020: Line1395
+    4301022: Line1418
+    4301024: Line1373
+    4301026: Line1384
+    4301028: Line1364
+    4301030: Line1144
+    4301032: Line1283
+    4301034: Line1243
+    4301036: Line1289
+    4301038: Line1267
+    4301040: Line1123
+    4301042: Line1242
+    4301044: Line1261
+    4301046: Cylinder033
+    4301048: Cylinder034
+    4301050: Plane057
+    4301052: Cylinder127
+    4301054: Cylinder126
+    4301056: Line1508
+    4301058: Object020
+    4301060: Box013
+    4301062: Object021
+    4301064: Line1507
+    4301066: Gengon048
+    4301068: Cylinder115
+    4301070: Gengon049
+    4301072: Cylinder116
+    4301074: Object022
+    4301076: Box014
+    4301078: Line1511
+    4301080: Object024
+    4301082: Box016
+    4301084: Object025
+    4301086: Line1512
+    4301088: Object023
+    4301090: Box015
+    4301092: Gengon050
+    4301094: Cylinder117
+    4301096: Helix003
+    4301098: Line024
+    4301100: Line026
+    4301102: Tube001
+    4301104: Torus006
+    4301106: Cylinder004
+    4301108: Cylinder003
+    4301110: Cylinder125
+    4301112: Box007
+    4301114: Cylinder058
+    4301116: Cylinder060
+    4301118: Cylinder059
+    4301120: Cylinder057
+    4301122: Line028
+    4301124: Line027
+    4301126: Plane079
+    4301128: Plane102
+    4301130: Plane087
+    4301132: Plane107
+    4301134: Plane090
+    4301136: Plane089
+    4301138: Plane096
+    4301140: Plane099
+    4301142: Plane100
+    4301144: Plane104
+    4301146: Plane081
+    4301148: Plane085
+    4301150: Plane105
+    4301152: Plane101
+    4301154: Plane095
+    4301156: Plane108
+    4301158: Plane084
+    4301160: Plane092
+    4301162: Plane082
+    4301164: Plane111
+    4301166: Plane093
+    4301168: Plane106
+    4301170: Plane116
+    4301172: Plane117
+    4301174: Plane088
+    4301176: Plane109
+    4301178: Plane115
+    4301180: Plane098
+    4301182: Plane114
+    4301184: Plane097
+    4301186: Plane110
+    4301188: Plane112
+    4301190: Plane094
+    4301192: Plane113
+    4301194: Plane118
+    4301196: Plane083
+    4301198: Plane103
+    4301200: Plane086
+    4301202: Plane091
+    4301204: Plane080
+    4301206: Plane119
+    4301208: Cylinder033
+    4301210: Line1459
+    4301212: Cylinder034
+    4301214: Tube037
+    4301216: Plane058
+    4301218: Tube035
+    4301220: Gengon026
+    4301222: Gengon028
+    4301224: Line012
+    4301226: Line003
+    4301228: Cylinder002
+    4301230: Cylinder007
+    4301232: Cylinder008
+    4301234: Cylinder006
+    4301236: Cylinder015
+    4301238: Cylinder014
+    4301240: Line004
+    4301242: Line009
+    4301244: Line005
+    4301246: Cylinder013
+    4301248: Cylinder012
+    4301250: Line010
+    4301252: Line006
+    4301254: Line007
+    4301256: Line011
+    4301258: Cylinder011
+    4301260: Cylinder010
+    4301262: Cylinder009
+    4301264: Line008
+    4301266: Line013
+    4301268: Line014
+    4301270: Cylinder016
+    4301272: Cylinder017
+    4301274: Cylinder018
+    4301276: Cylinder019
+    4301278: Cylinder020
+    4301280: Cylinder021
+    4301282: Line015
+    4301284: Line016
+    4301286: Line017
+    4301288: Cylinder022
+    4301290: Cylinder023
+    4301292: Line018
+    4301294: Line019
+    4301296: Line020
+    4301298: Line021
+    4301300: Cylinder024
+    4301302: Cylinder025
+    4301304: Cylinder026
+    4301306: Line022
+    4301308: Plane067
+    4301310: Box011
+    4301312: Plane066
+    4301314: Plane065
+    4301316: Plane068
+    4301318: Box012
+    4301320: Plane069
+    4301322: Plane070
+    4301324: Gengon047
+    4301326: Cylinder114
+    4301328: Cylinder107
+    4301330: Gengon041
+    4301332: Cylinder108
+    4301334: Gengon042
+    4301336: Cylinder110
+    4301338: Gengon044
+    4301340: Gengon046
+    4301342: Cylinder112
+    4301344: Cylinder082
+    4301346: Gengon040
+    4301348: Gengon045
+    4301350: Cylinder111
+    4301352: Cylinder098
+    4301354: Cylinder099
+    4301356: Cylinder100
+    4301358: Cylinder101
+    4301360: Line1510
+    4301362: Cylinder097
+    4301364: Cylinder094
+    4301366: Cylinder096
+    4301368: Cylinder095
+    4301370: Line1509
+    4301372: Line1484
+    4301374: Plane064
+    4301376: Text005
+    4301378: Line1485
+    4301380: Cylinder109
+    4301382: Gengon043
+    4301384: Cylinder113
+    4301386: Object019
+    7400000: Take 001
+    9500000: //RootNode
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.0254
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
